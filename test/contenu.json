@@ -36,12 +36,12 @@
 "bdo_companion/core/journal.pyc": "4611957b49864a5417cf3addeaf9c13c5c80236120df6dab4bfe3067dc869398",
 "bdo_companion/core/mises_a_jour.pyc": "d6e3b1e858a9e7e5f6362c4047323cb80bc3c611223bc1d8db3ba91e651fea9d",
 "bdo_companion/core/module.pyc": "cd52caaec3ce9dbbd0799a1b9d1c856b287d117787b261a6e424e2f44e6b4f07",
-"bdo_companion/core/noms_jeu.pyc": "0d9a94cc5e0a948327f3bd01bfe118384b9b583835fce78d2970296546ba7fdc",
+"bdo_companion/core/noms_jeu.pyc": "0c871907c0fd7e366bd31316c755705c478ad7154c3d079c3b8319427115933d",
 "bdo_companion/core/paths.pyc": "50bcdf62313ba23b08cfef792a86b1f3263e624ae8ca689541e86fa33fe2592e",
 "bdo_companion/core/reglages.pyc": "5187ccb7be06d6610c33600fb06bfac3a8cda6bf5570a54dae7f4202250f573e",
 "bdo_companion/core/text.pyc": "38e24adecf4787bd27cb1a33f5c2f4fad7439c8e0b3243cc70827c370c148dc0",
 "bdo_companion/i18n/en.json": "e2a777402dbacb42a0391a66180bd12013549ff5049ae7f0a254e6fc850baabf",
-"bdo_companion/i18n/game_en.json.gz": "c6992cd17943ba4297ebfd4fa24a1f0666686435aac51d16bfc2dc8d17aae34d",
+"bdo_companion/i18n/game_en.json.gz": "beec5e0f6cc6b3fb52ab1d60c6600a58bda6991e32d403db13d10e8bd21205ee",
 "bdo_companion/modules/__init__.pyc": "bcc7747f90eca5dbf3d179ac86883ba9b19f29a0da533b21f920f2b206b3955a",
 "bdo_companion/modules/accueil/__init__.pyc": "b818511629ddc46f6d48d165e54c43791fb4fd1b512b545fc6923c7645d710d1",
 "bdo_companion/modules/accueil/logic.pyc": "c6c7e7a1d94c8ef6931eb41590aed8f2e8f3df1647334503d1903135702c1f5e",
@@ -9169,6 +9169,6 @@
 "bdo_companion/ui/topbar.pyc": "8a8547eea5c6c38ec561ae6c117e499588c7dcb8b141468ec9cdb032626898f6",
 "bdo_companion/ui/widgets.pyc": "5a7a0be4fce367148d416a26a67c80362981e4fab5aac26b113544889459dc9c",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "2009bbbcf3cc49503e96406a3bb729fa597b95c3c127f808597e6f4850a52d91",
-"version.txt": "08a082ff6015f96cdbe7e8390988159e52f45e85082140a9f190501ddff21f3d"
+"version.json": "592aada4f901025a62d9e7c8a4f320f1fbf5a1a7fb4b9c662e5552f177acf932",
+"version.txt": "1fb244d3a44eb28382f555c4162e309aa34e9041ce970cfca318c652baeac1a9"
 }
