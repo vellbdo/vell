@@ -117,7 +117,7 @@
 "bdo_companion/modules/energie/amity.pyc": "a4a4f155439c03a8c333b90aa1a91ef501d36ad928cd22bdef5819b930af8b27",
 "bdo_companion/modules/energie/artwork.pyc": "e4cb6b46216da43fc2fd38b6c240f98758d0ce44f2b0bccb3b2095832a6306b5",
 "bdo_companion/modules/energie/consignes.pyc": "30ce5a412b46e3c2e98c4baa00e472f4c6a08a5a3c6bcd6796b1ff902366aa62",
-"bdo_companion/modules/energie/consignes_en.pyc": "ee91c6eebd9babe839ca9403ae9915698ed48e78a37322c60eadcbd2d7267c2c",
+"bdo_companion/modules/energie/consignes_en.pyc": "0c9f2752e205c012e91bbd6e1d02d9cc198d2e30254800e63ecdbff6547726a0",
 "bdo_companion/modules/energie/data/amity_combos.json": "248dd3c95a202ff3c977068344370e3689736c49dfdacd112b62195a9fc8559d",
 "bdo_companion/modules/energie/data/enrichissements/debut_histoires.json": "e016a989fb69c09c0029d493c4c5482ad45f2ea13dfba6e44db878f990ef1524",
 "bdo_companion/modules/energie/data/enrichissements/entrees_instances.json": "030d7670e2e05cb8f5698fd4aa36d0ada78cca8b9c72012e86d83ced838c81d0",
@@ -5140,6 +5140,7 @@
 "bdo_companion/modules/energie/data/lieux_corriges.json": "a39bdd5b1959dba2f716e5af8c3c57b602ac6e37b864169c3ced0d62ff66cd54",
 "bdo_companion/modules/energie/data/lieux_point3.json": "1162c762ee80f141dae08cafc6ad9792e5703f4f4d42614d82048e7d6f6e5f1e",
 "bdo_companion/modules/energie/data/mini_etapes.json": "b46dcabbf9d6140d0a02f02965323d901c08a9634fe0526236ba6552f298044b",
+"bdo_companion/modules/energie/data/mini_etapes_en.json": "d900932e46c91f25222c14b1060af2d0ec7c2a582a52aeddf498a7b80cd1da49",
 "bdo_companion/modules/energie/data/noms_dialogues.json": "997cb647cdc5e80fc949487e59d8b97cfe921bdd9464437b8a70b1429da185eb",
 "bdo_companion/modules/energie/data/npc_amity.json": "cd3f8c8662e7749878c013ce511fd412cdda0362e92c3a727bca6b36fc0108c0",
 "bdo_companion/modules/energie/data/quetes_alternatives.json": "691aef8e4b73277602b55f232062b8d582b698eb4f7170e4bf8aae000c935659",
@@ -5167,7 +5168,7 @@
 "bdo_companion/modules/energie/maximiser.pyc": "f012bf514d459e5a2a5c5f501d1aeb8b7b74dc05e2158245969b514276622f85",
 "bdo_companion/modules/energie/mes_quetes.pyc": "ffc574f9dec9d8d669bf6f3fdb8babaf3ed3ff4ebd816790a4da5654427ecddd",
 "bdo_companion/modules/energie/mini_etapes.pyc": "2b694472030c785965b1403a0972d33ac1457ff08e295a69fb49ddc04e093953",
-"bdo_companion/modules/energie/mini_etapes_en.pyc": "81b0e05fb5111c7d38057421de32e2eb67bd831806c9bddb88318e6764763317",
+"bdo_companion/modules/energie/mini_etapes_en.pyc": "c14252b02bc0e620ebeffeaabf55ad4f48ba93c0232bbcf125b9330c7f90dbb5",
 "bdo_companion/modules/energie/moteur_energie.pyc": "7f997f0930d349d1e2285519463e560c8329872e0dab633734619b4d13522fb4",
 "bdo_companion/modules/energie/moteur_prerequis.pyc": "789fa1a5bd0871beb44036223587c93bcaab07f0314e989587c122608c5be2dd",
 "bdo_companion/modules/energie/noms_dialogues.pyc": "095da26c92185c2ae33b9d2c9fb2cfe54c021a19102a94ad815c372aa20e10d2",
@@ -9172,6 +9173,6 @@
 "bdo_companion/ui/topbar.pyc": "8a8547eea5c6c38ec561ae6c117e499588c7dcb8b141468ec9cdb032626898f6",
 "bdo_companion/ui/widgets.pyc": "5a7a0be4fce367148d416a26a67c80362981e4fab5aac26b113544889459dc9c",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "74e5a5b4b0a001052f51aec166f3b017d3bb65f879c83ac9e12c17f464b07eb0",
-"version.txt": "929ac49ad05a02f01a0796738393147fd710e9a13bcf0cbdcb0f1737089be65f"
+"version.json": "352bf994f074fbb4a9b80e8b579175b06858d149b1d288476123aad436b87762",
+"version.txt": "bb05ce1cb6dc76bcb278ab0264fc19d871b92c339c9fe36e46f777e91fdd55a9"
 }
