@@ -41,8 +41,8 @@
 "bdo_companion/core/reglages.pyc": "5187ccb7be06d6610c33600fb06bfac3a8cda6bf5570a54dae7f4202250f573e",
 "bdo_companion/core/text.pyc": "38e24adecf4787bd27cb1a33f5c2f4fad7439c8e0b3243cc70827c370c148dc0",
 "bdo_companion/i18n/en.json": "6946f84a901e12d24b273098689a4b0d0a761aac939727064eaf5e1cc99afbe6",
-"bdo_companion/i18n/game_en.json.gz": "3522b2b3613a198b8a471e8b150f486c80884fe9ccc7d6023496bd2ac683dfe0",
-"bdo_companion/i18n/knowledge_en.json.gz": "53060ff0ba94496ff18e53cc0a5bc1ba133f7f611d7fa0c4c69bb4a36b958790",
+"bdo_companion/i18n/game_en.json.gz": "ee781d98b9176ece6b9a5ad1ff240120f4139406a7ef31cd779e880487935e65",
+"bdo_companion/i18n/knowledge_en.json.gz": "2286dedca01c117fdf895098c48036e059775c61ac87f32413cdd0595016fe5a",
 "bdo_companion/modules/__init__.pyc": "bcc7747f90eca5dbf3d179ac86883ba9b19f29a0da533b21f920f2b206b3955a",
 "bdo_companion/modules/accueil/__init__.pyc": "b818511629ddc46f6d48d165e54c43791fb4fd1b512b545fc6923c7645d710d1",
 "bdo_companion/modules/accueil/logic.pyc": "c6c7e7a1d94c8ef6931eb41590aed8f2e8f3df1647334503d1903135702c1f5e",
@@ -167,7 +167,7 @@
 "bdo_companion/modules/energie/data/iles.json": "db0fe509f00586f38addeacf4db55aca53db1dacbff1c0337bbff371b6e96050",
 "bdo_companion/modules/energie/data/journals_fr.json.gz": "4af4e2adeaf84de6798ddf172c378ce214c3ad7d5e0458508b20bf623b44bc9f",
 "bdo_companion/modules/energie/data/journaux_pastilles.json": "213002470eff7b7ea9e0a2f3abada7ad673cc7a668597d4bcdc28026473e69da",
-"bdo_companion/modules/energie/data/knowledge_fr.json.gz": "182fb10d6a10332652fa4d816ed3539fa4bb1c65e409941ff772668da8c829ba",
+"bdo_companion/modules/energie/data/knowledge_fr.json.gz": "a49a39851f957aa0edeb83f48db35a6b9db49dd9d856fd8d8c3e73ea328a0280",
 "bdo_companion/modules/energie/data/knowledge_icons/collected_conversationalist.webp": "6568c1fac55e38dce2192f3278fa57adaef6e10926027911b71a2bc8fb08ab0b",
 "bdo_companion/modules/energie/data/knowledge_icons/collected_ecology.webp": "23926533a795448e25758a39ee007fed0f66df0c953b5d942375d8f65c28c78c",
 "bdo_companion/modules/energie/data/knowledge_icons/collected_person.webp": "65997ab39c01e3b2753aa50984f082e325678acb0af21e26f8890f3caeff8ae6",
@@ -9173,6 +9173,6 @@
 "bdo_companion/ui/topbar.pyc": "8a8547eea5c6c38ec561ae6c117e499588c7dcb8b141468ec9cdb032626898f6",
 "bdo_companion/ui/widgets.pyc": "5a7a0be4fce367148d416a26a67c80362981e4fab5aac26b113544889459dc9c",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "53b6d11a90da0c44f9a8e838bc19b2d47477dac796cc267f51a5bd940d56313f",
-"version.txt": "6b79f89517cb034e123d371d02429d187a5f020bc9f135441001041e12432c08"
+"version.json": "9c54ead621f76b5eb31984f6799647041828aac4077b345c902318a2783b8d26",
+"version.txt": "8abc52da0cb8476f8d5ca2a78c3d0e8eea7e7035bc08bf50cfd8c72fac38ab30"
 }
