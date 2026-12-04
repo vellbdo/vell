@@ -9168,11 +9168,11 @@
 "bdo_companion/ui/sync_panel.pyc": "9737b4f1a0325d67cf6a602102eb7542677ea7eeb9f8c9797d8a75c4965202dd",
 "bdo_companion/ui/table.pyc": "ffb256960966f615f614c218e0fb8d8616754c4ac7aa3040ada5c3c11c7fcf70",
 "bdo_companion/ui/table_style.pyc": "a727015e57e1a44209dc9c28cf9d3504174cf3a73e3e9bd59319d52fb36d4157",
-"bdo_companion/ui/theme.pyc": "4beeb7c7c5f1f95abace81d54c718b09587115802a405461b9786de579f5f9f0",
+"bdo_companion/ui/theme.pyc": "7ec393787bf176506fb3408656efdd1fae5e609b21a6ad6c1532b6ae0f9ac9f2",
 "bdo_companion/ui/toast.pyc": "055ff0ff1db29f49395c637ed14333a12509be225fd3dfa68017728735e4a575",
 "bdo_companion/ui/topbar.pyc": "8a8547eea5c6c38ec561ae6c117e499588c7dcb8b141468ec9cdb032626898f6",
 "bdo_companion/ui/widgets.pyc": "5a7a0be4fce367148d416a26a67c80362981e4fab5aac26b113544889459dc9c",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "8c740263cdeac026b5252acc994c15e11a532e095daa0bc8ea49dbaa7a71eb67",
-"version.txt": "f2a7a8596abf711a8272985e1a8142b91178832e08df4e9021df2720e8296da0"
+"version.json": "35d2d4716906e2ab7b6dd99b43fb6b6c4818cc46b5a7063a69269e8951d7ce47",
+"version.txt": "81c7c4adace5f98dce7b240813d512f0fb29b031a53bba7a175dec0910343de3"
 }
