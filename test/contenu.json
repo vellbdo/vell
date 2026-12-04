@@ -5196,10 +5196,10 @@
 "bdo_companion/modules/objectifs/data/roads.npz": "e791baf83025afcfb3597c78860eb205440a7c066fb123fc154c1e39e23aa273",
 "bdo_companion/modules/objectifs/hotkeys.pyc": "93e1efb9f420f441d62fcc6165b8fc662177195ad1ccb05ce3f174c7892c944f",
 "bdo_companion/modules/objectifs/logic.pyc": "a5b573a36a6f268ee27b8190161dbf0b0d2a9d2d9c9b032afeffcba0e4f943ec",
-"bdo_companion/modules/objectifs/map_view.pyc": "71a418b1b62e30cc1acd555f4abef6e3b2d079ae5b40282785e7f8425a15e361",
+"bdo_companion/modules/objectifs/map_view.pyc": "94ddcf31f8670020c90e0225fa9dc0dd3005ec5624f4067e84efedbf45f49c94",
 "bdo_companion/modules/objectifs/minimap_path.pyc": "d5b279972b884f11e8dd54bf656f30e5ff06234c0a6ac70516e8d6deb023c420",
 "bdo_companion/modules/objectifs/overlay.pyc": "b110d98fe47fd7b40e8d048032b870dea0e98abe238b9c5370ae2d1ed3d9dca5",
-"bdo_companion/modules/objectifs/page.pyc": "e72d9b439e2a4cba13d29ff0bf4efcfb749f7e6e440e01e41f4b0a1cfcbd3377",
+"bdo_companion/modules/objectifs/page.pyc": "4047a3371f2c22277163c6515540f8e62f956eb8e747da59ad6fc12aa12dc67e",
 "bdo_companion/modules/objectifs/position.pyc": "f566c95ae59a901dd7ec6488e88f434c8ed71fe88934e9529af338cbe072721e",
 "bdo_companion/modules/objectifs/roads.pyc": "9722caeabd303814b2191629f9eced790b930bc1373e92a14b4cac98e5b34b29",
 "bdo_companion/modules/objectifs/route.pyc": "f2b86f5d61072945b384b0db1a014e1e920e94e1349f7eda5efe1e20fb562bd9",
@@ -9173,6 +9173,6 @@
 "bdo_companion/ui/topbar.pyc": "8a8547eea5c6c38ec561ae6c117e499588c7dcb8b141468ec9cdb032626898f6",
 "bdo_companion/ui/widgets.pyc": "5a7a0be4fce367148d416a26a67c80362981e4fab5aac26b113544889459dc9c",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "707c1a1c76b7eddcb1c7bd23372d46122ef521ce03c4dab88ff98a241c22343a",
-"version.txt": "44d035490d3c24bfe06f9ca7ea1d0ca48f54905c6e5c99c04ca27cc3003c9df6"
+"version.json": "bd9b4814bc8da7797e5123bb2f3030350c9d569950b73b59a2af68df45bd52b8",
+"version.txt": "b4b913242e1e473c945688d43109404d6ddfe7b16319e0281dd955601fa1d5b3"
 }
