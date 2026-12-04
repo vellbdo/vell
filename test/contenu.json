@@ -5195,11 +5195,11 @@
 "bdo_companion/modules/objectifs/data/regions_fr.json.gz": "b9846adfba87a5d4f9775453d6100295a4a4ecc9af1459c1f3c61aed44a44efd",
 "bdo_companion/modules/objectifs/data/roads.npz": "e791baf83025afcfb3597c78860eb205440a7c066fb123fc154c1e39e23aa273",
 "bdo_companion/modules/objectifs/hotkeys.pyc": "93e1efb9f420f441d62fcc6165b8fc662177195ad1ccb05ce3f174c7892c944f",
-"bdo_companion/modules/objectifs/logic.pyc": "a5b573a36a6f268ee27b8190161dbf0b0d2a9d2d9c9b032afeffcba0e4f943ec",
-"bdo_companion/modules/objectifs/map_view.pyc": "b869018b49ec9b481e3723c47c5fc701ae99daab7e8af05f00e3e1de5e7fca2f",
+"bdo_companion/modules/objectifs/logic.pyc": "8235c1da5acf8bc47b75789c85c439800126951c8b34014bc8773dd848f2e23e",
+"bdo_companion/modules/objectifs/map_view.pyc": "214601ba33ded9df1c6ca23d2435a3de6b35d28722da5f8e82283e7ed123f106",
 "bdo_companion/modules/objectifs/minimap_path.pyc": "d5b279972b884f11e8dd54bf656f30e5ff06234c0a6ac70516e8d6deb023c420",
 "bdo_companion/modules/objectifs/overlay.pyc": "b110d98fe47fd7b40e8d048032b870dea0e98abe238b9c5370ae2d1ed3d9dca5",
-"bdo_companion/modules/objectifs/page.pyc": "4047a3371f2c22277163c6515540f8e62f956eb8e747da59ad6fc12aa12dc67e",
+"bdo_companion/modules/objectifs/page.pyc": "157b8c2734c25c68ae024e7017d6ca362356bddfb156ffd5b19bc120374f485d",
 "bdo_companion/modules/objectifs/position.pyc": "f566c95ae59a901dd7ec6488e88f434c8ed71fe88934e9529af338cbe072721e",
 "bdo_companion/modules/objectifs/roads.pyc": "9722caeabd303814b2191629f9eced790b930bc1373e92a14b4cac98e5b34b29",
 "bdo_companion/modules/objectifs/route.pyc": "f2b86f5d61072945b384b0db1a014e1e920e94e1349f7eda5efe1e20fb562bd9",
@@ -9173,6 +9173,6 @@
 "bdo_companion/ui/topbar.pyc": "8a8547eea5c6c38ec561ae6c117e499588c7dcb8b141468ec9cdb032626898f6",
 "bdo_companion/ui/widgets.pyc": "5a7a0be4fce367148d416a26a67c80362981e4fab5aac26b113544889459dc9c",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "35d2d4716906e2ab7b6dd99b43fb6b6c4818cc46b5a7063a69269e8951d7ce47",
-"version.txt": "81c7c4adace5f98dce7b240813d512f0fb29b031a53bba7a175dec0910343de3"
+"version.json": "daa276be0012a5fc9088d707b0abb185567e8e772c277cf1b2ddb39d0c7d544b",
+"version.txt": "2d818bd1004871912284886bef69433bf034b11f73f5b012d39c5080162e00a8"
 }
