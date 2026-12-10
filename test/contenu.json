@@ -131,7 +131,7 @@
 "bdo_companion/modules/energie/data/enrichissements/validations_11.json": "2a038ce25f3efc987021dc0bf7c904b23103b42384a37b22334c3a0d084dd36f",
 "bdo_companion/modules/energie/data/enrichissements/validations_12.json": "901055eaef58ab0431d2e61f6bb706c9f57c8b8abc0f61b30e4c582fde26071d",
 "bdo_companion/modules/energie/data/enrichissements/validations_9.json": "19607e0aaf4160533d1e6c77bea705b2884e60b9c604a7a62aca1de5707cf992",
-"bdo_companion/modules/energie/data/enrichissements/zones_monstres_donneurs.json": "9c18524f4d0cff1939520b97248f62a83463ea20b0ffbde0a0022dde1fc0f9bf",
+"bdo_companion/modules/energie/data/enrichissements/zones_monstres_donneurs.json": "9135b5a8f3562e01200a5fbe0c5edb21c721e9d58726cfac0510b0c2a66c923f",
 "bdo_companion/modules/energie/data/explorations_fiche.json": "8f7748093dcaf3baa222c825169e8bbb58f9b975a1e768ab65a745b4143e557c",
 "bdo_companion/modules/energie/data/gerants_noeuds.json": "523d2e480fee02b01dc45266d6413799ffa1fb6dc4b5c88372aac90b1840ac59",
 "bdo_companion/modules/energie/data/guides/alustin.en.json": "4c42d6bf607925731aebee8cc7eaaccb2ef05339d23725ef30f1e6dd73dd53fa",
@@ -9176,6 +9176,6 @@
 "bdo_companion/ui/topbar.pyc": "8a8547eea5c6c38ec561ae6c117e499588c7dcb8b141468ec9cdb032626898f6",
 "bdo_companion/ui/widgets.pyc": "5a7a0be4fce367148d416a26a67c80362981e4fab5aac26b113544889459dc9c",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "dee507e988460a8e8e3b88cdc484f8a865147ef2dad9d4ac956c1598bed91578",
-"version.txt": "671df2a97ecf07f93c83ce065901372eaca848385c111850425fee3d12f82b2a"
+"version.json": "24e23c0b119c716d37f15cce2fa23a7288a9f91ddf6d6c5fc6adfdeee3725b15",
+"version.txt": "8271fb93aef1ab4761434dcafd6d4f01e8b6bdf454d341f67f08b390f391ff2f"
 }
