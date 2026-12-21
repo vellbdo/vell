@@ -5203,7 +5203,7 @@
 "bdo_companion/modules/objectifs/logic.pyc": "7487c51a80c66b72f029caae28034a6bbe92ad93645bed1512d25a40bce6b4ff",
 "bdo_companion/modules/objectifs/map_view.pyc": "af39b9b6e3fa978093205b1393d687c53a736d316667ce62265a86df0063b656",
 "bdo_companion/modules/objectifs/minimap_path.pyc": "69367b7f7a928f9c203686281000ebd5937eb647c7da8c742feda28b1f9ded33",
-"bdo_companion/modules/objectifs/overlay.pyc": "353dfed0ecf2b9fa85142ea39cb2d2c768fbf07ecf66c5bc379292c541a6fb79",
+"bdo_companion/modules/objectifs/overlay.pyc": "2d892f7c1a7043f680e5c1c82b7e6a37eda6e086b4acd87df4bfbd0f7abe587d",
 "bdo_companion/modules/objectifs/page.pyc": "24c3b124d6d459d42b040937ea5ffaf90949aead0f62ac7e31162750aaec16eb",
 "bdo_companion/modules/objectifs/position.pyc": "f566c95ae59a901dd7ec6488e88f434c8ed71fe88934e9529af338cbe072721e",
 "bdo_companion/modules/objectifs/roads.pyc": "1897395d1726a32f3c75d40e8739ac891c5d271e522a3dd324a689cea7560a92",
@@ -9106,7 +9106,7 @@
 "bdo_companion/ui/fonts/NotoSans-700.ttf": "a850614937d4695a230b147cf599023878b4f6f117d726797d4d21ecb4dfd427",
 "bdo_companion/ui/fonts/OFL-Cinzel.txt": "f5a242cf68ad6ebd0603b3359a74c593ca080318a681035be5296ba2c6b04ae6",
 "bdo_companion/ui/fonts/OFL-NotoSans.txt": "54ec7b5a35310ad66f9f3091426f7028484cbf9ae1ab5da30122ee412a3009e1",
-"bdo_companion/ui/game_overlay.pyc": "2048e6ad78129bb0bdff4f32f267470ab4d91924753537da6c9cfbe16e348939",
+"bdo_companion/ui/game_overlay.pyc": "ef5a7a4f977209142a5818496f1063addec9c079bfa2eed12387dc3d6269baf0",
 "bdo_companion/ui/help/connaissances_v05.webp": "366722948584afaf310f9becb0979dddd88d7833777303036908766853968fcf",
 "bdo_companion/ui/help/guide_panneau_v05.webp": "d5a68f413192828bf71d0ef56409bb058639c2d2284b7059d013153c016562cb",
 "bdo_companion/ui/help/guide_panneau_v05_en.webp": "13da757975ca5cd74b1c3e4c051b426c699fdb36dbe63b3159ee6c93f28de477",
@@ -9182,6 +9182,6 @@
 "bdo_companion/ui/topbar.pyc": "8a8547eea5c6c38ec561ae6c117e499588c7dcb8b141468ec9cdb032626898f6",
 "bdo_companion/ui/widgets.pyc": "5a7a0be4fce367148d416a26a67c80362981e4fab5aac26b113544889459dc9c",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "4af32f91d8a7677123d894be1b9ba38c32f8a9e86211d6783c31f83bce736eb9",
-"version.txt": "0dd159e8bc4d76afae1099d0c5f15b2173b0baf67f34c90c790e53b39ea07632"
+"version.json": "6ab0a25bf178ab0c84d54398ace979bacd70f329fd3eb9397f0c3d229bf7d9b6",
+"version.txt": "1608ae3a7ca533e8be04923620fd73c9b8c29997229c0b1a673cdc94bd5a1f30"
 }
