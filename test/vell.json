@@ -1,360 +1,367 @@
 {
-  "format": 2,
-  "version": "0.6",
-  "numero": 1797777201,
-  "commit": "0dca27b1",
-  "date": "2026-12-20",
-  "socle": "73153f0f9d9319f0",
-  "notes": "",
-  "maj": [
-    {
-      "depuis": 1795268027,
-      "numero": 1795275224,
-      "fichier": "paquets/vell-maj-1795275224.zip",
-      "sha256": "e86abde77d7be5f24fb250ad0b8a42af8ba671da52f548329bcf39d23a20bcf6",
-      "taille": 2639314
-    },
-    {
-      "depuis": 1795275224,
-      "numero": 1795278188,
-      "fichier": "paquets/vell-maj-1795278188.zip",
-      "sha256": "8e6aa680ae91ff4155398f31ba76430ddfdf1bc55c0afa805ec1b079aadc7255",
-      "taille": 2468721
-    },
-    {
-      "depuis": 1795278188,
-      "numero": 1795280045,
-      "fichier": "paquets/vell-maj-1795280045.zip",
-      "sha256": "25cd3cb85e8c9dc4db5835289179c78bb3eb81decb0d795cdaf70a1b19513a5e",
-      "taille": 201370
-    },
-    {
-      "depuis": 1795280045,
-      "numero": 1795300219,
-      "fichier": "paquets/vell-maj-1795300219.zip",
-      "sha256": "1a8ec205090afe2e2eb1ec26b0f25eabc31e3df6f52ac91ab9fde866f911df53",
-      "taille": 2428381
-    },
-    {
-      "depuis": 1795300219,
-      "numero": 1795357569,
-      "fichier": "paquets/vell-maj-1795357569.zip",
-      "sha256": "759e4d1a8fda0365807b3bdde785477fad9cbdb8de0378467a50e2bd659c0f04",
-      "taille": 141270
-    },
-    {
-      "depuis": 1795357569,
-      "numero": 1795360420,
-      "fichier": "paquets/vell-maj-1795360420.zip",
-      "sha256": "134b68b0c57f7ab1589a584921adbd1468d22123d5a817276a7680f382c255f7",
-      "taille": 5066
-    },
-    {
-      "depuis": 1795360420,
-      "numero": 1795364415,
-      "fichier": "paquets/vell-maj-1795364415.zip",
-      "sha256": "d24c8c44f732472b235bfbe090ea2b148c77b3be7e431b89e10b788156641827",
-      "taille": 75638
-    },
-    {
-      "depuis": 1795364415,
-      "numero": 1795370573,
-      "fichier": "paquets/vell-maj-1795370573.zip",
-      "sha256": "6481fa0a3b71a09a381c35749387166b990feec81540237551699c3d243bfd1a",
-      "taille": 19164
-    },
-    {
-      "depuis": 1795370573,
-      "numero": 1795798116,
-      "fichier": "paquets/vell-maj-1795798116.zip",
-      "sha256": "d4a572952f2fd1f1b53c61fb2742fd315a14116d5a11f4288453aacfe0f9626d",
-      "taille": 35356017
-    },
-    {
-      "depuis": 1795798116,
-      "numero": 1795813503,
-      "fichier": "paquets/vell-maj-1795813503.zip",
-      "sha256": "8af9a7d44a9537e9c2d0cacc2e44f9626bebf4712d605bea3725637097d3daad",
-      "taille": 55347
-    },
-    {
-      "depuis": 1795813503,
-      "numero": 1795814373,
-      "fichier": "paquets/vell-maj-1795814373.zip",
-      "sha256": "c39cdf12ea290131f384ebc1622a6203978af5c4575282211d2a8688d6da752f",
-      "taille": 8944
-    },
-    {
-      "depuis": 1795814373,
-      "numero": 1795815463,
-      "fichier": "paquets/vell-maj-1795815463.zip",
-      "sha256": "2e48799ed4188b53e35214576752e9c9d4d668f992c8b29792432a506043cd51",
-      "taille": 43888
-    },
-    {
-      "depuis": 1795815463,
-      "numero": 1795816277,
-      "fichier": "paquets/vell-maj-1795816277.zip",
-      "sha256": "b58ebbb840fc62fef9aeea4c7c8ef7e4f69b381f1aa2681f67b7b688e47f8b44",
-      "taille": 9019
-    },
-    {
-      "depuis": 1795816277,
-      "numero": 1795816570,
-      "fichier": "paquets/vell-maj-1795816570.zip",
-      "sha256": "bfe3a36037b0902ad1a9522b52ec940e854644a327db1bdf9fecfb09de68b851",
-      "taille": 26703
-    },
-    {
-      "depuis": 1795816570,
-      "numero": 1795818995,
-      "fichier": "paquets/vell-maj-1795818995.zip",
-      "sha256": "ffdfbebf7f5e7a841ce82418b3372d838724c272bae4cae228c8125c859fd20d",
-      "taille": 55847
-    },
-    {
-      "depuis": 1795818995,
-      "numero": 1795825919,
-      "fichier": "paquets/vell-maj-1795825919.zip",
-      "sha256": "310c321f5484c78c406c4a2d8b4e8073c79512ad59d6bb3fd723b42a48583422",
-      "taille": 18350
-    },
-    {
-      "depuis": 1795825919,
-      "numero": 1795857423,
-      "fichier": "paquets/vell-maj-1795857423.zip",
-      "sha256": "a2bdff73ef50b0c43cb215a9b40b450d76c1553803e22f59b159b7de691b410a",
-      "taille": 26019
-    },
-    {
-      "depuis": 1795857423,
-      "numero": 1795891121,
-      "fichier": "paquets/vell-maj-1795891121.zip",
-      "sha256": "33a4bef1f8ecc6a849c2d6db20eff3d97854f8d1fcbf730c0c0cf7eeb0bc833d",
-      "taille": 2121746
-    },
-    {
-      "depuis": 1795891121,
-      "numero": 1795892602,
-      "fichier": "paquets/vell-maj-1795892602.zip",
-      "sha256": "55feecf8dfe23a4593459966415f0e95df74204ea2ac24ad453e9f7b3a832e87",
-      "taille": 126358
-    },
-    {
-      "depuis": 1795892602,
-      "numero": 1795895364,
-      "fichier": "paquets/vell-maj-1795895364.zip",
-      "sha256": "96e84316f2d121b7ac8fd2c21a8cdc636dbec8f3f6b15517f8b59cdaa2966a76",
-      "taille": 39115
-    },
-    {
-      "depuis": 1795895364,
-      "numero": 1795913541,
-      "fichier": "paquets/vell-maj-1795913541.zip",
-      "sha256": "da7fd6ea36b90beae31dd194aadcb80db6823ad62841c9bc05ee1e982c6b7b8a",
-      "taille": 4015887
-    },
-    {
-      "depuis": 1795913541,
-      "numero": 1795952325,
-      "fichier": "paquets/vell-maj-1795952325.zip",
-      "sha256": "83fd2a15cb40c93cb52ee98861ed578e69916959d584638bd3ace9c4f32ee66c",
-      "taille": 3802196
-    },
-    {
-      "depuis": 1795952325,
-      "numero": 1795957103,
-      "fichier": "paquets/vell-maj-1795957103.zip",
-      "sha256": "34a428ccfb2e6615d80ac5d33009a58bb888dc0a8be65a936ed6e26fe495964b",
-      "taille": 13113
-    },
-    {
-      "depuis": 1795957103,
-      "numero": 1795970557,
-      "fichier": "paquets/vell-maj-1795970557.zip",
-      "sha256": "8f076fdadd756d0767fa273b8b6d3c698a78fa694519dc8945639959232db233",
-      "taille": 6228226
-    },
-    {
-      "depuis": 1795970557,
-      "numero": 1796335628,
-      "fichier": "paquets/vell-maj-1796335628.zip",
-      "sha256": "ee66f01ea978d19656fe0ab87c56b620153d76d8a0ab0ade143100a7d5c44ed7",
-      "taille": 566430
-    },
-    {
-      "depuis": 1796335628,
-      "numero": 1796366608,
-      "fichier": "paquets/vell-maj-1796366608.zip",
-      "sha256": "eaae8e9f320fe3569f46812022fd38784fc9a1e0f821e0cfe92f828641555724",
-      "taille": 3002406
-    },
-    {
-      "depuis": 1796366608,
-      "numero": 1796379580,
-      "fichier": "paquets/vell-maj-1796379580.zip",
-      "sha256": "5b7f70ed98a43099cdd6dbe4962657cc2d7caf1eb20ff6f38a8e35773a53aadf",
-      "taille": 573328
-    },
-    {
-      "depuis": 1796379580,
-      "numero": 1796380549,
-      "fichier": "paquets/vell-maj-1796380549.zip",
-      "sha256": "216ad108a365d4914a9ce491c6b270804c33b6ef32a41a0b69c5cfe273fd1bb7",
-      "taille": 15091
-    },
-    {
-      "depuis": 1796380549,
-      "numero": 1796381655,
-      "fichier": "paquets/vell-maj-1796381655.zip",
-      "sha256": "275a74e15073f1481642f684b2cedd1de25a6ebddc47c53eb81aeeb6cf33fe6d",
-      "taille": 57209
-    },
-    {
-      "depuis": 1796381655,
-      "numero": 1796384741,
-      "fichier": "paquets/vell-maj-1796384741.zip",
-      "sha256": "6bccab65876cd9e7092c953a3cc2c25476c9d97b1c0ece1ca00e7c34323f2338",
-      "taille": 85851
-    },
-    {
-      "depuis": 1796384741,
-      "numero": 1796404547,
-      "fichier": "paquets/vell-maj-1796404547.zip",
-      "sha256": "a3382080f2c8ef36e6c6893176e2e45af72188a511475610007f8602edcb1699",
-      "taille": 167982
-    },
-    {
-      "depuis": 1796404547,
-      "numero": 1796501171,
-      "fichier": "paquets/vell-maj-1796501171.zip",
-      "sha256": "7c22a14b328ce8b30bc574d582e6eaf88e7309aed831110dd7726608cfef84e1",
-      "taille": 255919
-    },
-    {
-      "depuis": 1796501171,
-      "numero": 1796513681,
-      "fichier": "paquets/vell-maj-1796513681.zip",
-      "sha256": "d807624368fb1e8a6a1597ab21b457e7fe7334f4932e1fdd0ec3ff6903f197b9",
-      "taille": 2496726
-    },
-    {
-      "depuis": 1796513681,
-      "numero": 1796551377,
-      "fichier": "paquets/vell-maj-1796551377.zip",
-      "sha256": "9a81e3c2a7c2754f004ec364d862d46b41bef2f7a562da66295fb63c1d278b73",
-      "taille": 15221
-    },
-    {
-      "depuis": 1796551377,
-      "numero": 1796627579,
-      "fichier": "paquets/vell-maj-1796627579.zip",
-      "sha256": "6d497e6629ac0301ea56a56f2de6eb8c710aa226a80941e015128ad8cac1b56c",
-      "taille": 26123
-    },
-    {
-      "depuis": 1796627579,
-      "numero": 1796821777,
-      "fichier": "paquets/vell-maj-1796821777.zip",
-      "sha256": "7dec217c1706d233b03d6e693786157978bde749af1c572209c8591e73236f4e",
-      "taille": 2785251
-    },
-    {
-      "depuis": 1796821777,
-      "numero": 1796836491,
-      "fichier": "paquets/vell-maj-1796836491.zip",
-      "sha256": "e5ad04acd8ed10632e9755effc2f430b1ad200ff6a9096d64144fc57588639b5",
-      "taille": 423548
-    },
-    {
-      "depuis": 1796836491,
-      "numero": 1796843459,
-      "fichier": "paquets/vell-maj-1796843459.zip",
-      "sha256": "70d654f6afb08f6246e349e1f90c2adcc4dcd4f053bd5250eaf04c2007e56659",
-      "taille": 2770791
-    },
-    {
-      "depuis": 1796843459,
-      "numero": 1796854646,
-      "fichier": "paquets/vell-maj-1796854646.zip",
-      "sha256": "70a5dd2d5db58511ff62b691279bbe01983b114faea7e2416aa63d181027f039",
-      "taille": 2483269
-    },
-    {
-      "depuis": 1796854646,
-      "numero": 1796884940,
-      "fichier": "paquets/vell-maj-1796884940.zip",
-      "sha256": "d9e9b3006e7233ed89ed29d285ef7b579d880e7c76b5f838bcfbde520cca5e67",
-      "taille": 112472
-    },
-    {
-      "depuis": 1796884940,
-      "numero": 1796917204,
-      "fichier": "paquets/vell-maj-1796917204.zip",
-      "sha256": "f834a2c56fb3a2861ff08d3de51339c4ae0d58afa812f1a67572a9030efaaf0b",
-      "taille": 6572678
-    },
-    {
-      "depuis": 1796917204,
-      "numero": 1796931665,
-      "fichier": "paquets/vell-maj-1796931665.zip",
-      "sha256": "062ce493153213a133365df1dc1f8800ec18d10c716ab21a694608042d91ad08",
-      "taille": 2823283
-    },
-    {
-      "depuis": 1796931665,
-      "numero": 1797425434,
-      "fichier": "paquets/vell-maj-1797425434.zip",
-      "sha256": "6808b87c03389f0cd045c1e30c1071fbe3188d25e8feeaefb85867c81a954cf2",
-      "taille": 5836532
-    },
-    {
-      "depuis": 1797425434,
-      "numero": 1797463477,
-      "fichier": "paquets/vell-maj-1797463477.zip",
-      "sha256": "6f974eefdf521e184c25f583cdfc6c5df596b6cda60e0cbc5dda8527176b9f6e",
-      "taille": 3181563
-    },
-    {
-      "depuis": 1797463477,
-      "numero": 1797494017,
-      "fichier": "paquets/vell-maj-1797494017.zip",
-      "sha256": "d7f7cbceb713d3e9b2155da3b1c34ebb74bc8a6c36df169a11a19337ac8571ba",
-      "taille": 2818657
-    },
-    {
-      "depuis": 1797494017,
-      "numero": 1797505073,
-      "fichier": "paquets/vell-maj-1797505073.zip",
-      "sha256": "f5e6ad3fdbba7b374efe8bef6b8ad3592b12d0125afea1972ba3e3d7e5275c6a",
-      "taille": 413772
-    },
-    {
-      "depuis": 1797505073,
-      "numero": 1797609149,
-      "fichier": "paquets/vell-maj-1797609149.zip",
-      "sha256": "9433ea1b4481df99a9cd1ca8898b1176c2b0b9ff23643c639810788030f9cbdd",
-      "taille": 432947
-    },
-    {
-      "depuis": 1797609149,
-      "numero": 1797613785,
-      "fichier": "paquets/vell-maj-1797613785.zip",
-      "sha256": "8dd6246a739a459a26ee999b0ad1d81f8a6eb22f0cb14d4fb067634cf3dbff10",
-      "taille": 168321
-    },
-    {
-      "depuis": 1797613785,
-      "numero": 1797777201,
-      "fichier": "paquets/vell-maj-1797777201.zip",
-      "sha256": "d0c155e4680bd05ef7e6079546ef9a5199a299b5b7dd72bb11035c70b735ce1f",
-      "taille": 2773222
-    }
-  ],
-  "installateur": {
-    "url": "https://github.com/vellbdo/vell/releases/download/installateur-1796843459/Vell-Setup.exe",
-    "sha256": "99ee671eb2f3820670f4e9027770ae9b88bf98f34205aa90bbce9b86078d36cc",
-    "taille": 181122885,
-    "numero": 1796843459
+ "format": 2,
+ "version": "0.6",
+ "numero": 1797888497,
+ "commit": "4ea33e47",
+ "date": "2026-12-21",
+ "socle": "73153f0f9d9319f0",
+ "notes": "",
+ "maj": [
+  {
+   "depuis": 1795268027,
+   "numero": 1795275224,
+   "fichier": "paquets/vell-maj-1795275224.zip",
+   "sha256": "e86abde77d7be5f24fb250ad0b8a42af8ba671da52f548329bcf39d23a20bcf6",
+   "taille": 2639314
+  },
+  {
+   "depuis": 1795275224,
+   "numero": 1795278188,
+   "fichier": "paquets/vell-maj-1795278188.zip",
+   "sha256": "8e6aa680ae91ff4155398f31ba76430ddfdf1bc55c0afa805ec1b079aadc7255",
+   "taille": 2468721
+  },
+  {
+   "depuis": 1795278188,
+   "numero": 1795280045,
+   "fichier": "paquets/vell-maj-1795280045.zip",
+   "sha256": "25cd3cb85e8c9dc4db5835289179c78bb3eb81decb0d795cdaf70a1b19513a5e",
+   "taille": 201370
+  },
+  {
+   "depuis": 1795280045,
+   "numero": 1795300219,
+   "fichier": "paquets/vell-maj-1795300219.zip",
+   "sha256": "1a8ec205090afe2e2eb1ec26b0f25eabc31e3df6f52ac91ab9fde866f911df53",
+   "taille": 2428381
+  },
+  {
+   "depuis": 1795300219,
+   "numero": 1795357569,
+   "fichier": "paquets/vell-maj-1795357569.zip",
+   "sha256": "759e4d1a8fda0365807b3bdde785477fad9cbdb8de0378467a50e2bd659c0f04",
+   "taille": 141270
+  },
+  {
+   "depuis": 1795357569,
+   "numero": 1795360420,
+   "fichier": "paquets/vell-maj-1795360420.zip",
+   "sha256": "134b68b0c57f7ab1589a584921adbd1468d22123d5a817276a7680f382c255f7",
+   "taille": 5066
+  },
+  {
+   "depuis": 1795360420,
+   "numero": 1795364415,
+   "fichier": "paquets/vell-maj-1795364415.zip",
+   "sha256": "d24c8c44f732472b235bfbe090ea2b148c77b3be7e431b89e10b788156641827",
+   "taille": 75638
+  },
+  {
+   "depuis": 1795364415,
+   "numero": 1795370573,
+   "fichier": "paquets/vell-maj-1795370573.zip",
+   "sha256": "6481fa0a3b71a09a381c35749387166b990feec81540237551699c3d243bfd1a",
+   "taille": 19164
+  },
+  {
+   "depuis": 1795370573,
+   "numero": 1795798116,
+   "fichier": "paquets/vell-maj-1795798116.zip",
+   "sha256": "d4a572952f2fd1f1b53c61fb2742fd315a14116d5a11f4288453aacfe0f9626d",
+   "taille": 35356017
+  },
+  {
+   "depuis": 1795798116,
+   "numero": 1795813503,
+   "fichier": "paquets/vell-maj-1795813503.zip",
+   "sha256": "8af9a7d44a9537e9c2d0cacc2e44f9626bebf4712d605bea3725637097d3daad",
+   "taille": 55347
+  },
+  {
+   "depuis": 1795813503,
+   "numero": 1795814373,
+   "fichier": "paquets/vell-maj-1795814373.zip",
+   "sha256": "c39cdf12ea290131f384ebc1622a6203978af5c4575282211d2a8688d6da752f",
+   "taille": 8944
+  },
+  {
+   "depuis": 1795814373,
+   "numero": 1795815463,
+   "fichier": "paquets/vell-maj-1795815463.zip",
+   "sha256": "2e48799ed4188b53e35214576752e9c9d4d668f992c8b29792432a506043cd51",
+   "taille": 43888
+  },
+  {
+   "depuis": 1795815463,
+   "numero": 1795816277,
+   "fichier": "paquets/vell-maj-1795816277.zip",
+   "sha256": "b58ebbb840fc62fef9aeea4c7c8ef7e4f69b381f1aa2681f67b7b688e47f8b44",
+   "taille": 9019
+  },
+  {
+   "depuis": 1795816277,
+   "numero": 1795816570,
+   "fichier": "paquets/vell-maj-1795816570.zip",
+   "sha256": "bfe3a36037b0902ad1a9522b52ec940e854644a327db1bdf9fecfb09de68b851",
+   "taille": 26703
+  },
+  {
+   "depuis": 1795816570,
+   "numero": 1795818995,
+   "fichier": "paquets/vell-maj-1795818995.zip",
+   "sha256": "ffdfbebf7f5e7a841ce82418b3372d838724c272bae4cae228c8125c859fd20d",
+   "taille": 55847
+  },
+  {
+   "depuis": 1795818995,
+   "numero": 1795825919,
+   "fichier": "paquets/vell-maj-1795825919.zip",
+   "sha256": "310c321f5484c78c406c4a2d8b4e8073c79512ad59d6bb3fd723b42a48583422",
+   "taille": 18350
+  },
+  {
+   "depuis": 1795825919,
+   "numero": 1795857423,
+   "fichier": "paquets/vell-maj-1795857423.zip",
+   "sha256": "a2bdff73ef50b0c43cb215a9b40b450d76c1553803e22f59b159b7de691b410a",
+   "taille": 26019
+  },
+  {
+   "depuis": 1795857423,
+   "numero": 1795891121,
+   "fichier": "paquets/vell-maj-1795891121.zip",
+   "sha256": "33a4bef1f8ecc6a849c2d6db20eff3d97854f8d1fcbf730c0c0cf7eeb0bc833d",
+   "taille": 2121746
+  },
+  {
+   "depuis": 1795891121,
+   "numero": 1795892602,
+   "fichier": "paquets/vell-maj-1795892602.zip",
+   "sha256": "55feecf8dfe23a4593459966415f0e95df74204ea2ac24ad453e9f7b3a832e87",
+   "taille": 126358
+  },
+  {
+   "depuis": 1795892602,
+   "numero": 1795895364,
+   "fichier": "paquets/vell-maj-1795895364.zip",
+   "sha256": "96e84316f2d121b7ac8fd2c21a8cdc636dbec8f3f6b15517f8b59cdaa2966a76",
+   "taille": 39115
+  },
+  {
+   "depuis": 1795895364,
+   "numero": 1795913541,
+   "fichier": "paquets/vell-maj-1795913541.zip",
+   "sha256": "da7fd6ea36b90beae31dd194aadcb80db6823ad62841c9bc05ee1e982c6b7b8a",
+   "taille": 4015887
+  },
+  {
+   "depuis": 1795913541,
+   "numero": 1795952325,
+   "fichier": "paquets/vell-maj-1795952325.zip",
+   "sha256": "83fd2a15cb40c93cb52ee98861ed578e69916959d584638bd3ace9c4f32ee66c",
+   "taille": 3802196
+  },
+  {
+   "depuis": 1795952325,
+   "numero": 1795957103,
+   "fichier": "paquets/vell-maj-1795957103.zip",
+   "sha256": "34a428ccfb2e6615d80ac5d33009a58bb888dc0a8be65a936ed6e26fe495964b",
+   "taille": 13113
+  },
+  {
+   "depuis": 1795957103,
+   "numero": 1795970557,
+   "fichier": "paquets/vell-maj-1795970557.zip",
+   "sha256": "8f076fdadd756d0767fa273b8b6d3c698a78fa694519dc8945639959232db233",
+   "taille": 6228226
+  },
+  {
+   "depuis": 1795970557,
+   "numero": 1796335628,
+   "fichier": "paquets/vell-maj-1796335628.zip",
+   "sha256": "ee66f01ea978d19656fe0ab87c56b620153d76d8a0ab0ade143100a7d5c44ed7",
+   "taille": 566430
+  },
+  {
+   "depuis": 1796335628,
+   "numero": 1796366608,
+   "fichier": "paquets/vell-maj-1796366608.zip",
+   "sha256": "eaae8e9f320fe3569f46812022fd38784fc9a1e0f821e0cfe92f828641555724",
+   "taille": 3002406
+  },
+  {
+   "depuis": 1796366608,
+   "numero": 1796379580,
+   "fichier": "paquets/vell-maj-1796379580.zip",
+   "sha256": "5b7f70ed98a43099cdd6dbe4962657cc2d7caf1eb20ff6f38a8e35773a53aadf",
+   "taille": 573328
+  },
+  {
+   "depuis": 1796379580,
+   "numero": 1796380549,
+   "fichier": "paquets/vell-maj-1796380549.zip",
+   "sha256": "216ad108a365d4914a9ce491c6b270804c33b6ef32a41a0b69c5cfe273fd1bb7",
+   "taille": 15091
+  },
+  {
+   "depuis": 1796380549,
+   "numero": 1796381655,
+   "fichier": "paquets/vell-maj-1796381655.zip",
+   "sha256": "275a74e15073f1481642f684b2cedd1de25a6ebddc47c53eb81aeeb6cf33fe6d",
+   "taille": 57209
+  },
+  {
+   "depuis": 1796381655,
+   "numero": 1796384741,
+   "fichier": "paquets/vell-maj-1796384741.zip",
+   "sha256": "6bccab65876cd9e7092c953a3cc2c25476c9d97b1c0ece1ca00e7c34323f2338",
+   "taille": 85851
+  },
+  {
+   "depuis": 1796384741,
+   "numero": 1796404547,
+   "fichier": "paquets/vell-maj-1796404547.zip",
+   "sha256": "a3382080f2c8ef36e6c6893176e2e45af72188a511475610007f8602edcb1699",
+   "taille": 167982
+  },
+  {
+   "depuis": 1796404547,
+   "numero": 1796501171,
+   "fichier": "paquets/vell-maj-1796501171.zip",
+   "sha256": "7c22a14b328ce8b30bc574d582e6eaf88e7309aed831110dd7726608cfef84e1",
+   "taille": 255919
+  },
+  {
+   "depuis": 1796501171,
+   "numero": 1796513681,
+   "fichier": "paquets/vell-maj-1796513681.zip",
+   "sha256": "d807624368fb1e8a6a1597ab21b457e7fe7334f4932e1fdd0ec3ff6903f197b9",
+   "taille": 2496726
+  },
+  {
+   "depuis": 1796513681,
+   "numero": 1796551377,
+   "fichier": "paquets/vell-maj-1796551377.zip",
+   "sha256": "9a81e3c2a7c2754f004ec364d862d46b41bef2f7a562da66295fb63c1d278b73",
+   "taille": 15221
+  },
+  {
+   "depuis": 1796551377,
+   "numero": 1796627579,
+   "fichier": "paquets/vell-maj-1796627579.zip",
+   "sha256": "6d497e6629ac0301ea56a56f2de6eb8c710aa226a80941e015128ad8cac1b56c",
+   "taille": 26123
+  },
+  {
+   "depuis": 1796627579,
+   "numero": 1796821777,
+   "fichier": "paquets/vell-maj-1796821777.zip",
+   "sha256": "7dec217c1706d233b03d6e693786157978bde749af1c572209c8591e73236f4e",
+   "taille": 2785251
+  },
+  {
+   "depuis": 1796821777,
+   "numero": 1796836491,
+   "fichier": "paquets/vell-maj-1796836491.zip",
+   "sha256": "e5ad04acd8ed10632e9755effc2f430b1ad200ff6a9096d64144fc57588639b5",
+   "taille": 423548
+  },
+  {
+   "depuis": 1796836491,
+   "numero": 1796843459,
+   "fichier": "paquets/vell-maj-1796843459.zip",
+   "sha256": "70d654f6afb08f6246e349e1f90c2adcc4dcd4f053bd5250eaf04c2007e56659",
+   "taille": 2770791
+  },
+  {
+   "depuis": 1796843459,
+   "numero": 1796854646,
+   "fichier": "paquets/vell-maj-1796854646.zip",
+   "sha256": "70a5dd2d5db58511ff62b691279bbe01983b114faea7e2416aa63d181027f039",
+   "taille": 2483269
+  },
+  {
+   "depuis": 1796854646,
+   "numero": 1796884940,
+   "fichier": "paquets/vell-maj-1796884940.zip",
+   "sha256": "d9e9b3006e7233ed89ed29d285ef7b579d880e7c76b5f838bcfbde520cca5e67",
+   "taille": 112472
+  },
+  {
+   "depuis": 1796884940,
+   "numero": 1796917204,
+   "fichier": "paquets/vell-maj-1796917204.zip",
+   "sha256": "f834a2c56fb3a2861ff08d3de51339c4ae0d58afa812f1a67572a9030efaaf0b",
+   "taille": 6572678
+  },
+  {
+   "depuis": 1796917204,
+   "numero": 1796931665,
+   "fichier": "paquets/vell-maj-1796931665.zip",
+   "sha256": "062ce493153213a133365df1dc1f8800ec18d10c716ab21a694608042d91ad08",
+   "taille": 2823283
+  },
+  {
+   "depuis": 1796931665,
+   "numero": 1797425434,
+   "fichier": "paquets/vell-maj-1797425434.zip",
+   "sha256": "6808b87c03389f0cd045c1e30c1071fbe3188d25e8feeaefb85867c81a954cf2",
+   "taille": 5836532
+  },
+  {
+   "depuis": 1797425434,
+   "numero": 1797463477,
+   "fichier": "paquets/vell-maj-1797463477.zip",
+   "sha256": "6f974eefdf521e184c25f583cdfc6c5df596b6cda60e0cbc5dda8527176b9f6e",
+   "taille": 3181563
+  },
+  {
+   "depuis": 1797463477,
+   "numero": 1797494017,
+   "fichier": "paquets/vell-maj-1797494017.zip",
+   "sha256": "d7f7cbceb713d3e9b2155da3b1c34ebb74bc8a6c36df169a11a19337ac8571ba",
+   "taille": 2818657
+  },
+  {
+   "depuis": 1797494017,
+   "numero": 1797505073,
+   "fichier": "paquets/vell-maj-1797505073.zip",
+   "sha256": "f5e6ad3fdbba7b374efe8bef6b8ad3592b12d0125afea1972ba3e3d7e5275c6a",
+   "taille": 413772
+  },
+  {
+   "depuis": 1797505073,
+   "numero": 1797609149,
+   "fichier": "paquets/vell-maj-1797609149.zip",
+   "sha256": "9433ea1b4481df99a9cd1ca8898b1176c2b0b9ff23643c639810788030f9cbdd",
+   "taille": 432947
+  },
+  {
+   "depuis": 1797609149,
+   "numero": 1797613785,
+   "fichier": "paquets/vell-maj-1797613785.zip",
+   "sha256": "8dd6246a739a459a26ee999b0ad1d81f8a6eb22f0cb14d4fb067634cf3dbff10",
+   "taille": 168321
+  },
+  {
+   "depuis": 1797613785,
+   "numero": 1797777201,
+   "fichier": "paquets/vell-maj-1797777201.zip",
+   "sha256": "d0c155e4680bd05ef7e6079546ef9a5199a299b5b7dd72bb11035c70b735ce1f",
+   "taille": 2773222
+  },
+  {
+   "depuis": 1797777201,
+   "numero": 1797888497,
+   "fichier": "test/paquets/vell-maj-1797888497.zip",
+   "sha256": "65c7912d4fe135a7bb8a5d26758626251e83cff366d2abbc7a390dfbfb11e626",
+   "taille": 1353242
   }
+ ],
+ "installateur": {
+  "url": "https://github.com/vellbdo/vell/releases/download/installateur-1796843459/Vell-Setup.exe",
+  "sha256": "99ee671eb2f3820670f4e9027770ae9b88bf98f34205aa90bbce9b86078d36cc",
+  "taille": 181122885,
+  "numero": 1796843459
+ }
 }
