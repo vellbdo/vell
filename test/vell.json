@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797934626,
- "commit": "aafe2d23",
+ "numero": 1797938532,
+ "commit": "89dc78fd",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "",
+ "notes": "Anglais : plus de mots français dans la fenêtre en jeu. Gentil Walagala : la flèche mène d'abord à Elfa.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -447,6 +447,13 @@
    "fichier": "test/paquets/vell-maj-1797934626.zip",
    "sha256": "42272734d861a5d79c70dc31aa1af7dafc75ccbd8e171e9a0817480737670239",
    "taille": 449
+  },
+  {
+   "depuis": 1797934626,
+   "numero": 1797938532,
+   "fichier": "test/paquets/vell-maj-1797938532.zip",
+   "sha256": "e296cc38795db87e594af848e397884238289d621b92a10a17d7fe251f261f11",
+   "taille": 3414319
   }
  ],
  "installateur": {
