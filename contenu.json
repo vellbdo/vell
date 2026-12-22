@@ -5206,10 +5206,10 @@
 "bdo_companion/modules/objectifs/logic.pyc": "5273932f791b1316d75426d2ad5f66fe40a218b0c52fe7da05a95accf24d320a",
 "bdo_companion/modules/objectifs/map_view.pyc": "0cec0e00873d8a913cdcab54edca5fa085b09a432b5157afb51c3f2474525da0",
 "bdo_companion/modules/objectifs/minimap_path.pyc": "4c7911126b2552f0c97fe15b8089a3f5073dbb669941ff9ab0ff02d5b0499553",
-"bdo_companion/modules/objectifs/overlay.pyc": "778003f5381f76a0bb6a923a0cecea849e8decb7bccea3ce91250489f542001d",
+"bdo_companion/modules/objectifs/overlay.pyc": "a01eb0c5bb7cfddb1945ee633ec93be356375ef9f273ed764fa0ab74589ba34b",
 "bdo_companion/modules/objectifs/page.pyc": "8121057bf6dadc85ed5a6845051fda97f8be9eae2036c78d9572d49cef0ca0c3",
 "bdo_companion/modules/objectifs/position.pyc": "577934844d9ccc88fb60183619bb091bbb0d6a425cfe5a3ad125839263c963be",
-"bdo_companion/modules/objectifs/roads.pyc": "f228ba40041cab80511703604aaca0cb6b2bd48703b56c394047269220e2208a",
+"bdo_companion/modules/objectifs/roads.pyc": "6442f7f47f8a4028fc3a5d034c93dca798b324bc16cc199d0f4ea0f07c3165d6",
 "bdo_companion/modules/objectifs/route.pyc": "f2b86f5d61072945b384b0db1a014e1e920e94e1349f7eda5efe1e20fb562bd9",
 "bdo_companion/modules/signaler/__init__.pyc": "259d96777a96605a5eeb571ef3cb6ba6f78ae257a1bba35c452d2ca27d7985ab",
 "bdo_companion/modules/signaler/data/autorites.pem": "faeaeb2ba7c836b612bd7229e1e40c6fc9bc5e72c50baacbbe3418cb46ed43ef",
@@ -9196,6 +9196,6 @@
 "bdo_companion/ui/topbar.pyc": "ceaf7f25fb5e267626a38916d3f1d138dc9fa7e4db5df37e92055464b6e8224a",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "39c08e04de947c8946638d675663958d225b6054197faa49f338c35dd50d4114",
-"version.txt": "27da925cd6c7159b2e85024382f4b2ed089a2dff54d9f164b8b9d95daa2d32a9"
+"version.json": "7c8c830b5fc2c16ebdb63e738dad294c132faeea9dcb63baca7015f7549d2abb",
+"version.txt": "f98dae18151afc7a01d028efb1be4c4e9d1350d16becd1c6621cd384e6b49b0f"
 }
