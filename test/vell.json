@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797932699,
- "commit": "18c26130",
+ "numero": 1797933812,
+ "commit": "ece2790a",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "Désert de Valencia : ta position est lue dans le sable (minicarte en 2D) et le désert se fait en une seule traversée\nConnaissances : boutons plus petits sous les onglets, on voit mieux le paysage\nSignaler en jeu : l'étape reste affichée pendant que tu écris\nCarte : un seul point vert pour ta position",
+ "notes": "Panneau de synchro stable en anglais, guide de synchro refait, « Effacer mes connaissances » remet tout à zéro, titres longs entiers dans la fenêtre de suivi.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -426,6 +426,13 @@
    "fichier": "test/paquets/vell-maj-1797932699.zip",
    "sha256": "2035231fa48c90d1bd10e612ea31378f73c36b39d2d5ed33c734aee5ac795f4f",
    "taille": 3070924
+  },
+  {
+   "depuis": 1797932699,
+   "numero": 1797933812,
+   "fichier": "test/paquets/vell-maj-1797933812.zip",
+   "sha256": "10d90cbe29378cef308400728fa6f5a2403b36c5228dee1c56d7beab0019f0ae",
+   "taille": 324267
   }
  ],
  "installateur": {
