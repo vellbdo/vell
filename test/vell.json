@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797908527,
- "commit": "2597d4dd",
+ "numero": 1797910616,
+ "commit": "67d0c11e",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "Nouveau look « Paysage » : fond lumineux, cadres noir charbon translucides, polices du site, boutons lisibles. Fenêtre en jeu refaite, sans vide autour des consignes courtes.",
+ "notes": "Journaux d'aventure : les étapes suivent l'ordre des quêtes du jeu, sans redemander ce qui est déjà fait. Consignes relues : plus courtes, plus claires, avec la personne à qui rendre la quête. Fenêtre en jeu : bouton « Fait » assorti au nouveau look.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -405,6 +405,13 @@
    "fichier": "test/paquets/vell-maj-1797908527.zip",
    "sha256": "7f4af2b86db6502d1ce602290fb2c0293dd45196ef81a1c3f8da992683c7fc1f",
    "taille": 924604
+  },
+  {
+   "depuis": 1797908527,
+   "numero": 1797910616,
+   "fichier": "test/paquets/vell-maj-1797910616.zip",
+   "sha256": "ce69c2aab054a7d8d274b687bba3df47ee5fb594f2aeb03ea5c94dc9224991dc",
+   "taille": 759402
   }
  ],
  "installateur": {
