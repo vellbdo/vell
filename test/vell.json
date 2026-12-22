@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797910616,
- "commit": "67d0c11e",
+ "numero": 1797930048,
+ "commit": "e5b8018c",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "Journaux d'aventure : les étapes suivent l'ordre des quêtes du jeu, sans redemander ce qui est déjà fait. Consignes relues : plus courtes, plus claires, avec la personne à qui rendre la quête. Fenêtre en jeu : bouton « Fait » assorti au nouveau look.",
+ "notes": "La fenêtre de Vell tient de nouveau sur les petits écrans, bouton « Fait » plus sobre en jeu, noms des PNJ en anglais.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -412,6 +412,13 @@
    "fichier": "test/paquets/vell-maj-1797910616.zip",
    "sha256": "ce69c2aab054a7d8d274b687bba3df47ee5fb594f2aeb03ea5c94dc9224991dc",
    "taille": 759402
+  },
+  {
+   "depuis": 1797910616,
+   "numero": 1797930048,
+   "fichier": "test/paquets/vell-maj-1797930048.zip",
+   "sha256": "e5c6d8b5a144f1edbbd9f44ea2df550957fe8a1ff3444376eb5fdc9a9ed4b985",
+   "taille": 54419
   }
  ],
  "installateur": {

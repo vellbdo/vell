@@ -5176,7 +5176,7 @@
 "bdo_companion/modules/energie/moteur_energie.pyc": "7f997f0930d349d1e2285519463e560c8329872e0dab633734619b4d13522fb4",
 "bdo_companion/modules/energie/moteur_prerequis.pyc": "0de77b89773127757086a465d0f3071595f3d63dd5bbace1e03d743357f976be",
 "bdo_companion/modules/energie/noms_dialogues.pyc": "095da26c92185c2ae33b9d2c9fb2cfe54c021a19102a94ad815c372aa20e10d2",
-"bdo_companion/modules/energie/page.pyc": "bd441103ec7c2cde742ce1e800ebca067162ff9d909c92ba4d8636bce17cff6c",
+"bdo_companion/modules/energie/page.pyc": "41cd039fcf27f1cbf2aa706e31da231e7f8ce6b7293585cbc04eb5ca0a9597f7",
 "bdo_companion/modules/energie/parcours.pyc": "8252faaf5a93b6ae49277a9fb58c6f68c488f459b230c74b356658cf9e3cf42e",
 "bdo_companion/modules/energie/parcours_actif.pyc": "c63d71c23a99eba55bc6a1c040ed8bfd39471c7c83513b6c82d1443c1d2609f8",
 "bdo_companion/modules/energie/parcours_tab.pyc": "85a3fc82aa5fdcff9e1bb14aad26ab37780a7e62bd4248ac29e453fd71e7dabc",
@@ -9184,7 +9184,7 @@
 "bdo_companion/ui/magic_glow.pyc": "ea634059029334149e976e7b03551debc6ccd500779a60b4293b971732c5ad6c",
 "bdo_companion/ui/main_window.pyc": "44cb3b1380094822b2657786619c1a439fb29f91f26046a2d75a5414f2c5b028",
 "bdo_companion/ui/mises_a_jour.pyc": "5dc27e2f2ee3b968ff1307362a9761dd089c516926f306d4e5973b71ebacd6b4",
-"bdo_companion/ui/onglets.pyc": "d87dd73d4930f71f469c6021daafd80f2537c03a75cb415e1860d6495d11d228",
+"bdo_companion/ui/onglets.pyc": "2f425862ada28edb92d85bd4a77f90afce7cbde879b40f654f0e1c369188a12b",
 "bdo_companion/ui/page_art.pyc": "c0a9444ca6b07905110bea66f459af7b43e7a07828c2bdc23cd51ed170ed32be",
 "bdo_companion/ui/panels.pyc": "955a79f9b8979524cfcf8a2e860be73d8de8bfdf6c77e0c0c4e0389ffb917dba",
 "bdo_companion/ui/single_instance.pyc": "38f27702eaa5bf57e01bb5f92178b679082bb6549ee2e3f8e7bde5924cce34e8",
@@ -9197,6 +9197,6 @@
 "bdo_companion/ui/topbar.pyc": "ceaf7f25fb5e267626a38916d3f1d138dc9fa7e4db5df37e92055464b6e8224a",
 "bdo_companion/ui/widgets.pyc": "5a9774095f1f6d041901d71720dac5c06db5f49074b5eb6c81afd4f3d8e7101c",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "20aa84c43385e5581dc0642845d962cbf1be19da354ef1e2c4307f2bcee0b70d",
-"version.txt": "dca37f6e41c76a7c6148f660fc2dbdbda50e1304f2ee75765d86b314190f23e2"
+"version.json": "5794f7b04fc54ed7f16fafe81daaa30454e4999f91eeb054b14d91666c313a54",
+"version.txt": "95fd0d3afdba4851185292deaecc54e5f5f968463a32ae5cb9c318e7116b3881"
 }
