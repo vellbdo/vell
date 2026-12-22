@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797907288,
- "commit": "4538738b",
+ "numero": 1797908527,
+ "commit": "2597d4dd",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "**Fenêtre en jeu refaite**\n- Elle ne laisse plus de double derrière elle quand elle change de taille, et ne clignote plus.\n- Elle suit la fenêtre du jeu, s'aligne sur les bords quand tu la poses et garde sa place d'une fois à l'autre.\n**Rangement**\n- La page Journaux d'aventure est retirée ; leurs connaissances restent dans le Parcours et le Répertoire.",
+ "notes": "Nouveau look « Paysage » : fond lumineux, cadres noir charbon translucides, polices du site, boutons lisibles. Fenêtre en jeu refaite, sans vide autour des consignes courtes.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -398,6 +398,13 @@
    "fichier": "test/paquets/vell-maj-1797907288.zip",
    "sha256": "f6bd6c872b06492c10b77597a26c33c7138e364b0807a0750cea333a5a3ca5d9",
    "taille": 131041
+  },
+  {
+   "depuis": 1797907288,
+   "numero": 1797908527,
+   "fichier": "test/paquets/vell-maj-1797908527.zip",
+   "sha256": "7f4af2b86db6502d1ce602290fb2c0293dd45196ef81a1c3f8da992683c7fc1f",
+   "taille": 924604
   }
  ],
  "installateur": {
