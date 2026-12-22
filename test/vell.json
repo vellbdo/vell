@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797930048,
- "commit": "e5b8018c",
+ "numero": 1797932699,
+ "commit": "18c26130",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "La fenêtre de Vell tient de nouveau sur les petits écrans, bouton « Fait » plus sobre en jeu, noms des PNJ en anglais.",
+ "notes": "Désert de Valencia : ta position est lue dans le sable (minicarte en 2D) et le désert se fait en une seule traversée\nConnaissances : boutons plus petits sous les onglets, on voit mieux le paysage\nSignaler en jeu : l'étape reste affichée pendant que tu écris\nCarte : un seul point vert pour ta position",
  "maj": [
   {
    "depuis": 1795268027,
@@ -419,6 +419,13 @@
    "fichier": "test/paquets/vell-maj-1797930048.zip",
    "sha256": "e5c6d8b5a144f1edbbd9f44ea2df550957fe8a1ff3444376eb5fdc9a9ed4b985",
    "taille": 54419
+  },
+  {
+   "depuis": 1797930048,
+   "numero": 1797932699,
+   "fichier": "test/paquets/vell-maj-1797932699.zip",
+   "sha256": "2035231fa48c90d1bd10e612ea31378f73c36b39d2d5ed33c734aee5ac795f4f",
+   "taille": 3070924
   }
  ],
  "installateur": {
