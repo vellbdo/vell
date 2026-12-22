@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797906043,
- "commit": "1194b800",
+ "numero": 1797907288,
+ "commit": "4538738b",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "Désert : trajet par les routes et position lue près des lieux-dits. Journaux d'aventure qui se suivent dans le bon ordre. Fenêtre en jeu plus stable, nouveau logo, icône de Windows sans fond noir.",
+ "notes": "**Fenêtre en jeu refaite**\n- Elle ne laisse plus de double derrière elle quand elle change de taille, et ne clignote plus.\n- Elle suit la fenêtre du jeu, s'aligne sur les bords quand tu la poses et garde sa place d'une fois à l'autre.\n**Rangement**\n- La page Journaux d'aventure est retirée ; leurs connaissances restent dans le Parcours et le Répertoire.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -391,6 +391,13 @@
    "fichier": "test/paquets/vell-maj-1797906043.zip",
    "sha256": "2d0a51204ab312d20970d88e047c8005b479e58af398b7c2276eca34abc62013",
    "taille": 3828470
+  },
+  {
+   "depuis": 1797906043,
+   "numero": 1797907288,
+   "fichier": "test/paquets/vell-maj-1797907288.zip",
+   "sha256": "f6bd6c872b06492c10b77597a26c33c7138e364b0807a0750cea333a5a3ca5d9",
+   "taille": 131041
   }
  ],
  "installateur": {
