@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797939633,
- "commit": "d8cabeca",
+ "numero": 1797943828,
+ "commit": "02da79ae",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "Vell en anglais : lieux, aperçu et carte traduits partout. La fenêtre « Parcours lancé » ne reste plus blanche.",
+ "notes": "Le tracé bleu suit le sentier jusqu'au bout au lieu de couper à travers un mur ou une falaise.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -461,6 +461,13 @@
    "fichier": "test/paquets/vell-maj-1797939633.zip",
    "sha256": "c1563dff27e8dd6e334c9403b8da134b98445d6cd0c2b4ea556d2201f3269806",
    "taille": 572099
+  },
+  {
+   "depuis": 1797939633,
+   "numero": 1797943828,
+   "fichier": "test/paquets/vell-maj-1797943828.zip",
+   "sha256": "64401b156891b394410f1054da6c151efb235044166f9b792743558a928458ea",
+   "taille": 74983
   }
  ],
  "installateur": {
