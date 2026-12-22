@@ -450,9 +450,9 @@
   }
  ],
  "installateur": {
-  "url": "https://github.com/vellbdo/vell/releases/download/installateur-1796843459/Vell-Setup.exe",
-  "sha256": "99ee671eb2f3820670f4e9027770ae9b88bf98f34205aa90bbce9b86078d36cc",
-  "taille": 181122885,
-  "numero": 1796843459
+  "url": "https://github.com/vellbdo/vell/releases/download/installateur-1797934626/Vell-Setup.exe",
+  "sha256": "a46cc083742bd53471f9f5f5f33540f4522500eb7a2684c4b80da21376846f13",
+  "taille": 183459572,
+  "numero": 1797934626
  }
 }
