@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797943828,
- "commit": "02da79ae",
+ "numero": 1797952117,
+ "commit": "d2092503",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "Le tracé bleu suit le sentier jusqu'au bout au lieu de couper à travers un mur ou une falaise.",
+ "notes": "",
  "maj": [
   {
    "depuis": 1795268027,
@@ -468,6 +468,13 @@
    "fichier": "test/paquets/vell-maj-1797943828.zip",
    "sha256": "64401b156891b394410f1054da6c151efb235044166f9b792743558a928458ea",
    "taille": 74983
+  },
+  {
+   "depuis": 1797943828,
+   "numero": 1797952117,
+   "fichier": "test/paquets/vell-maj-1797952117.zip",
+   "sha256": "d0051f071e801f247e84157a93aaff2380693c527332418db1dcdd30b1fb25f9",
+   "taille": 2897209
   }
  ],
  "installateur": {
