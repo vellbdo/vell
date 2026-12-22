@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797938532,
- "commit": "89dc78fd",
+ "numero": 1797939633,
+ "commit": "d8cabeca",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "Anglais : plus de mots français dans la fenêtre en jeu. Gentil Walagala : la flèche mène d'abord à Elfa.",
+ "notes": "Vell en anglais : lieux, aperçu et carte traduits partout. La fenêtre « Parcours lancé » ne reste plus blanche.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -454,6 +454,13 @@
    "fichier": "test/paquets/vell-maj-1797938532.zip",
    "sha256": "e296cc38795db87e594af848e397884238289d621b92a10a17d7fe251f261f11",
    "taille": 3414319
+  },
+  {
+   "depuis": 1797938532,
+   "numero": 1797939633,
+   "fichier": "test/paquets/vell-maj-1797939633.zip",
+   "sha256": "c1563dff27e8dd6e334c9403b8da134b98445d6cd0c2b4ea556d2201f3269806",
+   "taille": 572099
   }
  ],
  "installateur": {
