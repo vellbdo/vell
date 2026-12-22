@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797892123,
- "commit": "f295bc47",
- "date": "2026-12-21",
+ "numero": 1797898661,
+ "commit": "a1693da8",
+ "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "",
+ "notes": "Consignes : même contenu en français et en anglais ; consignes françaises corrigées (Elvia à Keplan, Petit Sangoon, Thyshelle Arms, Clorince…)",
  "maj": [
   {
    "depuis": 1795268027,
@@ -370,6 +370,13 @@
    "fichier": "test/paquets/vell-maj-1797892123.zip",
    "sha256": "47e31268d5c9dcc031764f5fd8cd693921a91933c2570f66c89c359627093fee",
    "taille": 599385
+  },
+  {
+   "depuis": 1797892123,
+   "numero": 1797898661,
+   "fichier": "test/paquets/vell-maj-1797898661.zip",
+   "sha256": "1c1ee5a1d087edf9700557927f52f27c51cc64cd8b78b899a6399fc095934a7c",
+   "taille": 2662191
   }
  ],
  "installateur": {
