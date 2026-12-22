@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797934355,
- "commit": "604a6b1c",
+ "numero": 1797934626,
+ "commit": "aafe2d23",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "Nouveau profil : la liste des catégories à ouvrir est juste dès le départ. Fiche d'un monstre à plusieurs meutes : une zone d'abord, les autres à la suite.",
+ "notes": "",
  "maj": [
   {
    "depuis": 1795268027,
@@ -440,6 +440,13 @@
    "fichier": "test/paquets/vell-maj-1797934355.zip",
    "sha256": "23faa97c8efbb8742d2e47236c8ae90a99386a35676632d3d1b187bfbb17f989",
    "taille": 202261
+  },
+  {
+   "depuis": 1797934355,
+   "numero": 1797934626,
+   "fichier": "test/paquets/vell-maj-1797934626.zip",
+   "sha256": "42272734d861a5d79c70dc31aa1af7dafc75ccbd8e171e9a0817480737670239",
+   "taille": 449
   }
  ],
  "installateur": {
