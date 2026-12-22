@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1797933812,
- "commit": "ece2790a",
+ "numero": 1797934355,
+ "commit": "604a6b1c",
  "date": "2026-12-22",
  "socle": "73153f0f9d9319f0",
- "notes": "Panneau de synchro stable en anglais, guide de synchro refait, « Effacer mes connaissances » remet tout à zéro, titres longs entiers dans la fenêtre de suivi.",
+ "notes": "Nouveau profil : la liste des catégories à ouvrir est juste dès le départ. Fiche d'un monstre à plusieurs meutes : une zone d'abord, les autres à la suite.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -433,6 +433,13 @@
    "fichier": "test/paquets/vell-maj-1797933812.zip",
    "sha256": "10d90cbe29378cef308400728fa6f5a2403b36c5228dee1c56d7beab0019f0ae",
    "taille": 324267
+  },
+  {
+   "depuis": 1797933812,
+   "numero": 1797934355,
+   "fichier": "test/paquets/vell-maj-1797934355.zip",
+   "sha256": "23faa97c8efbb8742d2e47236c8ae90a99386a35676632d3d1b187bfbb17f989",
+   "taille": 202261
   }
  ],
  "installateur": {
