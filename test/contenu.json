@@ -15,7 +15,7 @@
 "bdo_companion/capture/readers/hud.pyc": "c12e2349a1bcd2f827a29a258151a3b3b865ee5b179d2513dd6e20ab7f1efa75",
 "bdo_companion/capture/readers/knowledge.pyc": "9dbd33f2575cecd16e1b0b50d26d96c7444405d3e265fb8a6804ceef223aa0a7",
 "bdo_companion/capture/readers/knowledge_lists.pyc": "5eda3834c9396c2c08e0b285644b23cf0ec9ecd927086f13dda48d348ab08269",
-"bdo_companion/capture/readers/minimap.pyc": "43ebb7ca32e06fd4b41f0f365344e24286a01dbdaef90921d45cd36e9355ef3f",
+"bdo_companion/capture/readers/minimap.pyc": "094918a58881bb645339d4807c3eea35e7f2327697df79ca178144769ccd7969",
 "bdo_companion/capture/readers/myinfo.pyc": "bc845d0a38e16fdb99800f20c4694cd9feca24e5c97c52162c7e3f0d5ce94559",
 "bdo_companion/capture/readers/quests.pyc": "70749d9a103788464f006ea1a949ec5cc5a0e9a5cd7459f4f43d257d00769270",
 "bdo_companion/capture/recorder.pyc": "2e6ee9444ecabcf846af0557e26ea0ba6aca710aa02896000f39634f558c9dde",
@@ -9198,6 +9198,6 @@
 "bdo_companion/ui/topbar.pyc": "ceaf7f25fb5e267626a38916d3f1d138dc9fa7e4db5df37e92055464b6e8224a",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "06813565d281a602feef9558bad51943d364ac40fd82340f4d0375167a04669a",
-"version.txt": "d2bb959752906c3b46155f220dd11cf9d2d1395fb6ae955ec69cd814d70a191c"
+"version.json": "fa08279f1e25720d338b3485d9223207c9726a09c172537856804e8aa94eaa23",
+"version.txt": "71fe1479c6e648048a7bfab0217f40b808880923425c68e3db2f5dc5a1a2c9a9"
 }
