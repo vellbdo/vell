@@ -39,6 +39,7 @@
 "bdo_companion/core/module.pyc": "cd52caaec3ce9dbbd0799a1b9d1c856b287d117787b261a6e424e2f44e6b4f07",
 "bdo_companion/core/noms_jeu.pyc": "e4790df0085054b80c2163a8f721850685807971e18001ccb86f2ccfcceb8a28",
 "bdo_companion/core/paths.pyc": "0af7d6cad6962e6fcbefa9bd12fa62ce0e002b7879393f127ae18560ff78f3e7",
+"bdo_companion/core/presence.pyc": "9233dbd7e78a9e22f3f322619e321dc41fd18931b0bf5dc0eec2637ee50d053a",
 "bdo_companion/core/reglages.pyc": "5187ccb7be06d6610c33600fb06bfac3a8cda6bf5570a54dae7f4202250f573e",
 "bdo_companion/core/text.pyc": "38e24adecf4787bd27cb1a33f5c2f4fad7439c8e0b3243cc70827c370c148dc0",
 "bdo_companion/i18n/en.json": "4331b7a399120c48f2e56a3cd4aa13868e86c941c897b32419e215c2455dde39",
@@ -9179,7 +9180,7 @@
 "bdo_companion/ui/kit_icons.pyc": "d98c87dcca61ebf7682aa84b3291da4c3f7ba061572b956c45c5d2ea129d1d1e",
 "bdo_companion/ui/logo.pyc": "8289a409b148f8b1b585e1365b100c95991446eda9b1f3f26474d019a2006264",
 "bdo_companion/ui/magic_glow.pyc": "541c78bb2a59ec042168e669def402a371d83ef62229683fcd0b6eb683ea0812",
-"bdo_companion/ui/main_window.pyc": "78e2c0b12e349de3e970fb4f2b8d3e12d1a1b02c99d7e5bba239cbc0c7b8008c",
+"bdo_companion/ui/main_window.pyc": "6e2592c5b92b41d912ac1950b9e94f4e011ae9ad4aae37708934b65b92b8b3e0",
 "bdo_companion/ui/mises_a_jour.pyc": "5dc27e2f2ee3b968ff1307362a9761dd089c516926f306d4e5973b71ebacd6b4",
 "bdo_companion/ui/onglets.pyc": "18c248b6df69d893f67dcfcee078a0241e11a4828e11377725f69ee8250489de",
 "bdo_companion/ui/page_art.pyc": "55ec7e669383af42427d92892c6509066eaa1e2b77131510fbe5857677a7c4b9",
@@ -9196,6 +9197,6 @@
 "bdo_companion/ui/topbar.pyc": "ceaf7f25fb5e267626a38916d3f1d138dc9fa7e4db5df37e92055464b6e8224a",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "16bdbb4a9cc87212ffba0e4f50510098a78d3cb8fb600a1469298466ec0ee56d",
-"version.txt": "0e8c4348baee26eba00ad26fba2f8c845c64b88d5e1ae7722da909d3540dd61e"
+"version.json": "fe2a3ddf522bcf44e74fa88065966e4c02de1b1c3b8ce417386b25b023e74680",
+"version.txt": "d9b6a849bd0394524f78aa4c6f64f07d49aa9cd3ea8bb4b794e4cb2598a993fb"
 }
