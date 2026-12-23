@@ -37,7 +37,7 @@
 "bdo_companion/core/journal.pyc": "4ddd7479c119625d9f2a14a60c45d3f74d6f9548691929b777412217a0737a11",
 "bdo_companion/core/mises_a_jour.pyc": "630949ac1bca8309ce07340e46dea2fcf94e9c81fd029cc75216bc004372f9ca",
 "bdo_companion/core/module.pyc": "cd52caaec3ce9dbbd0799a1b9d1c856b287d117787b261a6e424e2f44e6b4f07",
-"bdo_companion/core/noms_jeu.pyc": "e4790df0085054b80c2163a8f721850685807971e18001ccb86f2ccfcceb8a28",
+"bdo_companion/core/noms_jeu.pyc": "113933b409ef27596036537223ae5a099d386924d15ac65e6b10ca6f8f00c3e3",
 "bdo_companion/core/paths.pyc": "0af7d6cad6962e6fcbefa9bd12fa62ce0e002b7879393f127ae18560ff78f3e7",
 "bdo_companion/core/presence.pyc": "9233dbd7e78a9e22f3f322619e321dc41fd18931b0bf5dc0eec2637ee50d053a",
 "bdo_companion/core/reglages.pyc": "5187ccb7be06d6610c33600fb06bfac3a8cda6bf5570a54dae7f4202250f573e",
@@ -9199,6 +9199,6 @@
 "bdo_companion/ui/topbar.pyc": "ceaf7f25fb5e267626a38916d3f1d138dc9fa7e4db5df37e92055464b6e8224a",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "db0165046a8d258be867cb526037bf400ed0fe8d54b3029ade6ac6d95e84484f",
-"version.txt": "9cc4c444e8f30cbef252990db25f1b0d756b5990011c2efc94f3f5b7b4f91d4a"
+"version.json": "f820a2a33f6053c359c9d42030107f261a3c560fc2000dfc4e48dabf8420059e",
+"version.txt": "b341157d8a446c0fb2d373ed9bea123ece69fe3dd484dc6b6ad4e88a7873dfb4"
 }
