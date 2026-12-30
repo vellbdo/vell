@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798652564,
- "commit": "be580c26",
+ "numero": 1798653432,
+ "commit": "8ae46f17",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Drieghan relue pour l'énergie, et six connaissances que le jeu ne donne plus",
+ "notes": "O'dyllita relue pour l'énergie, et l'amitié demandée toujours indiquée",
  "maj": [
   {
    "depuis": 1795268027,
@@ -797,6 +797,13 @@
    "fichier": "test/paquets/vell-maj-1798652564.zip",
    "sha256": "e6649ace5d1e4897931e022425f902b6c6ce75ec146569095ef6bf160f48ac91",
    "taille": 3310586
+  },
+  {
+   "depuis": 1798652564,
+   "numero": 1798653432,
+   "fichier": "test/paquets/vell-maj-1798653432.zip",
+   "sha256": "925474e6dced568162a5dcc1295496399cc0e1fd44ed57284705d04a1665209c",
+   "taille": 3267595
   }
  ],
  "installateur": {
