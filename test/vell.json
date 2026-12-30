@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798660644,
- "commit": "ae97cd18",
+ "numero": 1798661902,
+ "commit": "d753a137",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Drieghan I se suit arrêt par arrêt dans la fenêtre en jeu, avec une barre à losanges. Le parcours demande 124 quêtes de moins pour la même énergie.",
+ "notes": "La barre à losanges commence là où tu en es dans l'histoire, et Vell coche tout seul les connaissances des quêtes déjà finies.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -832,6 +832,13 @@
    "fichier": "test/paquets/vell-maj-1798660644.zip",
    "sha256": "bb0cc790c8520095a4bcaedc989405747f0be28fde00ecac11f5edf94b33d100",
    "taille": 253745
+  },
+  {
+   "depuis": 1798660644,
+   "numero": 1798661902,
+   "fichier": "test/paquets/vell-maj-1798661902.zip",
+   "sha256": "f517fc90b58830f700e3035b0eadacc177165dc7e7bb139ecc41e774c27fa004",
+   "taille": 207850
   }
  ],
  "installateur": {
