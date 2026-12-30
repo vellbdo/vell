@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798653432,
- "commit": "8ae46f17",
+ "numero": 1798654721,
+ "commit": "2607fe14",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "O'dyllita relue pour l'énergie, et l'amitié demandée toujours indiquée",
+ "notes": "Mer, Montagne de l'hiver éternel, Ulukita et fin d'Edania relues. S'approcher d'un nœud suffit pour 57 lieux qui envoyaient à leur gérant. Les quêtes principales sont nommées, et les quêtes qui se prennent pendant une autre ne passent plus pour libres.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -804,6 +804,13 @@
    "fichier": "test/paquets/vell-maj-1798653432.zip",
    "sha256": "925474e6dced568162a5dcc1295496399cc0e1fd44ed57284705d04a1665209c",
    "taille": 3267595
+  },
+  {
+   "depuis": 1798653432,
+   "numero": 1798654721,
+   "fichier": "test/paquets/vell-maj-1798654721.zip",
+   "sha256": "e8f39145a258a7f6197bd515205fe9a8d695fc748b2da7d0e82e87d614841505",
+   "taille": 3268508
   }
  ],
  "installateur": {
