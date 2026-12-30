@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798645613,
- "commit": "90d3b416",
+ "numero": 1798652564,
+ "commit": "be580c26",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Parcours : Vell commence par les points d'énergie les plus rapides à gagner, en comptant ce qu'il te reste à faire pour chaque palier. Clique sur Recalculer pour en profiter. Kamasylvia relue : quêtes, lieux et personnages corrigés. « Une conversation avec Elion » : va voir Elina Leight au parlement de Kalis.",
+ "notes": "Drieghan relue pour l'énergie, et six connaissances que le jeu ne donne plus",
  "maj": [
   {
    "depuis": 1795268027,
@@ -790,6 +790,13 @@
    "fichier": "test/paquets/vell-maj-1798645613.zip",
    "sha256": "632500c587e055ee6f809e0f8865f4be3b7898db7cc0edf3dec87fd3e40d2515",
    "taille": 3493463
+  },
+  {
+   "depuis": 1798645613,
+   "numero": 1798652564,
+   "fichier": "test/paquets/vell-maj-1798652564.zip",
+   "sha256": "e6649ace5d1e4897931e022425f902b6c6ce75ec146569095ef6bf160f48ac91",
+   "taille": 3310586
   }
  ],
  "installateur": {
