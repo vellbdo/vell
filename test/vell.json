@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798658771,
- "commit": "e037786b",
+ "numero": 1798660644,
+ "commit": "ae97cd18",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Le parcours guide maintenant 697 points d'énergie sur 700 : des journaux d'aventure reviennent (O'dyllita, Kamasylvia, Valencia, Matin radieux…) et une trentaine de lieux sont corrigés.",
+ "notes": "Drieghan I se suit arrêt par arrêt dans la fenêtre en jeu, avec une barre à losanges. Le parcours demande 124 quêtes de moins pour la même énergie.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -825,6 +825,13 @@
    "fichier": "test/paquets/vell-maj-1798658771.zip",
    "sha256": "7fd4de0719b70e6d1a614020004a143e10a5437ca911bac415dc36f71359fdc5",
    "taille": 3336655
+  },
+  {
+   "depuis": 1798658771,
+   "numero": 1798660644,
+   "fichier": "test/paquets/vell-maj-1798660644.zip",
+   "sha256": "bb0cc790c8520095a4bcaedc989405747f0be28fde00ecac11f5edf94b33d100",
+   "taille": 253745
   }
  ],
  "installateur": {
