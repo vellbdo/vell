@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798664191,
- "commit": "7e53f4f9",
+ "numero": 1798670786,
+ "commit": "b736a0e8",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Neuf histoires se suivent maintenant avec la barre à losanges (Drieghan, O'dyllita, Astralle, Edania). Une histoire commencée se fait d'une traite, sans étape au milieu.",
+ "notes": "Les grandes histoires de toutes les régions se suivent maintenant avec la barre à losanges. À Mediah, Vell dit quoi choisir au carrefour.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -846,6 +846,13 @@
    "fichier": "test/paquets/vell-maj-1798664191.zip",
    "sha256": "26ba86068f53bf711452ed17a82a4e778e20c7e365555b9ee462428a35d33405",
    "taille": 201185
+  },
+  {
+   "depuis": 1798664191,
+   "numero": 1798670786,
+   "fichier": "test/paquets/vell-maj-1798670786.zip",
+   "sha256": "c2f3724dd9f665c79676809e315267b56d5f4dc2356542202969238dd87a2cf0",
+   "taille": 154686
   }
  ],
  "installateur": {
