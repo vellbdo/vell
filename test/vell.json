@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798625042,
- "commit": "94302800",
+ "numero": 1798626026,
+ "commit": "8c2ab3d5",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Serendia relue : 24 connaissances utiles à l'énergie corrigées, plus simples à obtenir ou mieux expliquées.",
+ "notes": "Les deux Journaux de voyage de la Vieille Lune reviennent au parcours : 1 énergie chacun.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -741,6 +741,13 @@
    "fichier": "test/paquets/vell-maj-1798625042.zip",
    "sha256": "92ba4f220c3316e6b33cb2c84d87404781ed89a06ad6dc10ccd5f06c31d06bde",
    "taille": 3219255
+  },
+  {
+   "depuis": 1798625042,
+   "numero": 1798626026,
+   "fichier": "test/paquets/vell-maj-1798626026.zip",
+   "sha256": "b217961c467df6edecd772d1c8b115b82bfaeef208fab8b236ef1dd29675b17c",
+   "taille": 2897685
   }
  ],
  "installateur": {
