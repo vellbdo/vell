@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798640293,
- "commit": "69ebf3e0",
+ "numero": 1798642339,
+ "commit": "6ef7f3ad",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Mediah relue pour l'énergie : quêtes manquantes ajoutées, carrefour de l'histoire annoncé, lieux à découvrir au bon endroit. Et 37 connaissances d'autres régions indiquent enfin la quête qui les donne.",
+ "notes": "Valencia relue : le parchemin de Zobadi s'obtient avec un lingot de 10 G, l'amitié demandée par Afuaru est indiquée, et plusieurs lieux de rendu sont corrigés.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -776,6 +776,13 @@
    "fichier": "test/paquets/vell-maj-1798640293.zip",
    "sha256": "cd877ee5306656ca21eae15acc578df86ed2b3a1f1e935aa75c0ba6b533a573e",
    "taille": 3252809
+  },
+  {
+   "depuis": 1798640293,
+   "numero": 1798642339,
+   "fichier": "test/paquets/vell-maj-1798642339.zip",
+   "sha256": "6916765d3acce66a54f9e3bd8b9f5955b0f701506035c220fee395b0263bef3f",
+   "taille": 3207855
   }
  ],
  "installateur": {
