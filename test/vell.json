@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798642339,
- "commit": "6ef7f3ad",
+ "numero": 1798645613,
+ "commit": "90d3b416",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Valencia relue : le parchemin de Zobadi s'obtient avec un lingot de 10 G, l'amitié demandée par Afuaru est indiquée, et plusieurs lieux de rendu sont corrigés.",
+ "notes": "Parcours : Vell commence par les points d'énergie les plus rapides à gagner, en comptant ce qu'il te reste à faire pour chaque palier. Clique sur Recalculer pour en profiter. Kamasylvia relue : quêtes, lieux et personnages corrigés. « Une conversation avec Elion » : va voir Elina Leight au parlement de Kalis.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -783,6 +783,13 @@
    "fichier": "test/paquets/vell-maj-1798642339.zip",
    "sha256": "6916765d3acce66a54f9e3bd8b9f5955b0f701506035c220fee395b0263bef3f",
    "taille": 3207855
+  },
+  {
+   "depuis": 1798642339,
+   "numero": 1798645613,
+   "fichier": "test/paquets/vell-maj-1798645613.zip",
+   "sha256": "632500c587e055ee6f809e0f8865f4be3b7898db7cc0edf3dec87fd3e40d2515",
+   "taille": 3493463
   }
  ],
  "installateur": {
