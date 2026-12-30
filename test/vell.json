@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798670786,
- "commit": "b736a0e8",
+ "numero": 1798673143,
+ "commit": "ab61a043",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Les grandes histoires de toutes les régions se suivent maintenant avec la barre à losanges. À Mediah, Vell dit quoi choisir au carrefour.",
+ "notes": "Les consignes sont réécrites : une phrase courte qui dit quoi faire et où. L’Autel du magicien mène maintenant à la bonne personne.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -853,6 +853,13 @@
    "fichier": "test/paquets/vell-maj-1798670786.zip",
    "sha256": "c2f3724dd9f665c79676809e315267b56d5f4dc2356542202969238dd87a2cf0",
    "taille": 154686
+  },
+  {
+   "depuis": 1798670786,
+   "numero": 1798673143,
+   "fichier": "test/paquets/vell-maj-1798673143.zip",
+   "sha256": "00a16d16c2c80762e53f81b4c3fe1b6363a1304db9166a902cdefb81f0f6d6ed",
+   "taille": 3420549
   }
  ],
  "installateur": {
