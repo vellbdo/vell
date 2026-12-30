@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798661902,
- "commit": "d753a137",
+ "numero": 1798664191,
+ "commit": "7e53f4f9",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "La barre à losanges commence là où tu en es dans l'histoire, et Vell coche tout seul les connaissances des quêtes déjà finies.",
+ "notes": "Neuf histoires se suivent maintenant avec la barre à losanges (Drieghan, O'dyllita, Astralle, Edania). Une histoire commencée se fait d'une traite, sans étape au milieu.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -839,6 +839,13 @@
    "fichier": "test/paquets/vell-maj-1798661902.zip",
    "sha256": "f517fc90b58830f700e3035b0eadacc177165dc7e7bb139ecc41e774c27fa004",
    "taille": 207850
+  },
+  {
+   "depuis": 1798661902,
+   "numero": 1798664191,
+   "fichier": "test/paquets/vell-maj-1798664191.zip",
+   "sha256": "26ba86068f53bf711452ed17a82a4e778e20c7e365555b9ee462428a35d33405",
+   "taille": 201185
   }
  ],
  "installateur": {
