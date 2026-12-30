@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798637236,
- "commit": "824aa46b",
+ "numero": 1798639473,
+ "commit": "f667a0a5",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "700 points d'énergie comme dans le jeu : les journaux d'Edania sont guidés, et le parcours fait d'abord le plus simple.",
+ "notes": "Calpheon relue pour l'énergie : toute la catégorie Histoire I s'achète au même comptoir, quatre conseillers à qui il suffit de parler, Lac Kaia nord au bon endroit.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -762,6 +762,13 @@
    "fichier": "test/paquets/vell-maj-1798637236.zip",
    "sha256": "4403af96b9dd048cc13d1e4339340f17de23f5229abd699d82593bf2675e381b",
    "taille": 2638671
+  },
+  {
+   "depuis": 1798637236,
+   "numero": 1798639473,
+   "fichier": "test/paquets/vell-maj-1798639473.zip",
+   "sha256": "e4a7e2356fe89dd6b97296f5764b6a3f503fc7c7c24786ee0f6287f40773cebb",
+   "taille": 3335425
   }
  ],
  "installateur": {
