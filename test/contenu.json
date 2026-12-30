@@ -112,7 +112,7 @@
 "bdo_companion/modules/energie/data/journals_fr.json.gz": "e577196f0308d920deb6a0eb5b3e186a7a125ebf56828deb4daae1cd1fb37f56",
 "bdo_companion/modules/energie/data/journaux_guides.json": "c4d6dc9593e3da4e936d52770d7a3b25a9bdf82b1e2e02c5b7b79f8c02e7a81c",
 "bdo_companion/modules/energie/data/journaux_pastilles.json": "55b963d1ceac8f83c79eb55a9c678062d9eb2c9d9dcb17df66d65a0c44fce1a5",
-"bdo_companion/modules/energie/data/knowledge_fr.json.gz": "491ba3b9025226fc5d6b3ac765bd74ed95ca7f0fbdc26b66e1da196d2195924a",
+"bdo_companion/modules/energie/data/knowledge_fr.json.gz": "aca4847a215d50523644ceb0552152dff5a035d3254c124137964833b6d4dd50",
 "bdo_companion/modules/energie/data/knowledge_icons/collected_conversationalist.webp": "6568c1fac55e38dce2192f3278fa57adaef6e10926027911b71a2bc8fb08ab0b",
 "bdo_companion/modules/energie/data/knowledge_icons/collected_ecology.webp": "23926533a795448e25758a39ee007fed0f66df0c953b5d942375d8f65c28c78c",
 "bdo_companion/modules/energie/data/knowledge_icons/collected_person.webp": "65997ab39c01e3b2753aa50984f082e325678acb0af21e26f8890f3caeff8ae6",
@@ -5120,7 +5120,7 @@
 "bdo_companion/modules/energie/import_catalogue.pyc": "69508fa8280fc4fab111effb27d3f25062e25ac802a0b8bb3f6a88624cd05924",
 "bdo_companion/modules/energie/itinerary_tab.pyc": "39b343fb5a23ccbae9a58b9caca4ab4a48d467a18d8512bec283a831b8ccccad",
 "bdo_companion/modules/energie/journals.pyc": "fe18ec2381d55e9c6adf264b799b313beaf8a63def9f559422a3b8c2b558d738",
-"bdo_companion/modules/energie/journaux_de_cote.pyc": "bcd872589be9c2a456b2e9a3b73e5de90333b7766dbd593cb106117c39d59a23",
+"bdo_companion/modules/energie/journaux_de_cote.pyc": "a8831b0782b19f629307e162136ce020edc1bc58d54aeeaa589d118da020d208",
 "bdo_companion/modules/energie/lieux_contextuels.pyc": "ac6b64b3b0ac0637f7a9c6e8d3ba2babe295ac232672b41095fe9e6c4c7b6c06",
 "bdo_companion/modules/energie/lieux_point3.pyc": "e937eba8d78abbdf83b593aad7feaf527f3182febfaa58e6d62189f9491971e1",
 "bdo_companion/modules/energie/locations.pyc": "962cac1ea7ce915324cade68efcda52b3896511e332f2f7b4ba16e25c73e07d9",
@@ -5135,7 +5135,7 @@
 "bdo_companion/modules/energie/objets_rares.pyc": "020c7a1abea1bf4ac3b9359d0bd5676bef6e5507fbfa0a696c3df9c1c83d54f5",
 "bdo_companion/modules/energie/page.pyc": "a4b2ba511430503827dc7f32383dc41a49abffd6d96a1d29b761999c621c611d",
 "bdo_companion/modules/energie/parcours.pyc": "92e9881701b9f5a99784ace2d5abcf6279eee98951b18587becffaa438ad5e52",
-"bdo_companion/modules/energie/parcours_actif.pyc": "25c470b1193e31c42406ffb6779c2eed2d20fc67d97bebfa68e09a889ce4c61f",
+"bdo_companion/modules/energie/parcours_actif.pyc": "1f13b429eac3f3dda5cdc4da8f724bfc10789ac96164bd7720e4f2b4f0763163",
 "bdo_companion/modules/energie/parcours_tab.pyc": "ad4987c43c47490212110b4b5bdff346781a61c965af8d8da67c805d8e60579f",
 "bdo_companion/modules/energie/place_status.pyc": "b49ce38ba287b865b09ece32ef1a1b88be365bb0ccf0736e8a0aba45af6f56ff",
 "bdo_companion/modules/energie/planificateur.pyc": "1c2c95e46f4e7fa918b2fdbe4e5c78b981a536e2cbd46a7c01f4edec21c99ac3",
@@ -9171,6 +9171,6 @@
 "bdo_companion/ui/topbar.pyc": "ceaf7f25fb5e267626a38916d3f1d138dc9fa7e4db5df37e92055464b6e8224a",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "16e1d8ecc34fd8682660fcfbd9b671964c162094670a73fb9c7cb5d2fa7d0a1a",
-"version.txt": "bc3641eff5b2a6fc9552f8a132547b39c35f8a796aaf295ab4667606bc3046cd"
+"version.json": "f28688bf16d9176cc59e947e8251ca6f289b284b7d910ba9fa20dce156e8a593",
+"version.txt": "659796702fbcc4c236b862fca9dbba71984c015475dc7bd0c2bbb68d3c2ab493"
 }
