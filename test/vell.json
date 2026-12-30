@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798623399,
- "commit": "8441ca17",
+ "numero": 1798625042,
+ "commit": "94302800",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "",
+ "notes": "Serendia relue : 24 connaissances utiles à l'énergie corrigées, plus simples à obtenir ou mieux expliquées.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -734,6 +734,13 @@
    "fichier": "test/paquets/vell-maj-1798623399.zip",
    "sha256": "f1922f4075021af4b1423757c02c690fbf4cc27246365acf6cf28b29f9c04bc2",
    "taille": 166224
+  },
+  {
+   "depuis": 1798623399,
+   "numero": 1798625042,
+   "fichier": "test/paquets/vell-maj-1798625042.zip",
+   "sha256": "92ba4f220c3316e6b33cb2c84d87404781ed89a06ad6dc10ccd5f06c31d06bde",
+   "taille": 3219255
   }
  ],
  "installateur": {
