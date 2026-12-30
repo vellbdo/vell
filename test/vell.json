@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798639473,
- "commit": "f667a0a5",
+ "numero": 1798640293,
+ "commit": "69ebf3e0",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Calpheon relue pour l'énergie : toute la catégorie Histoire I s'achète au même comptoir, quatre conseillers à qui il suffit de parler, Lac Kaia nord au bon endroit.",
+ "notes": "Mediah relue pour l'énergie : quêtes manquantes ajoutées, carrefour de l'histoire annoncé, lieux à découvrir au bon endroit. Et 37 connaissances d'autres régions indiquent enfin la quête qui les donne.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -769,6 +769,13 @@
    "fichier": "test/paquets/vell-maj-1798639473.zip",
    "sha256": "e4a7e2356fe89dd6b97296f5764b6a3f503fc7c7c24786ee0f6287f40773cebb",
    "taille": 3335425
+  },
+  {
+   "depuis": 1798639473,
+   "numero": 1798640293,
+   "fichier": "test/paquets/vell-maj-1798640293.zip",
+   "sha256": "cd877ee5306656ca21eae15acc578df86ed2b3a1f1e935aa75c0ba6b533a573e",
+   "taille": 3252809
   }
  ],
  "installateur": {
