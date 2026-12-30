@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798626026,
- "commit": "8c2ab3d5",
+ "numero": 1798635269,
+ "commit": "03598ecb",
  "date": "2026-12-30",
  "socle": "73153f0f9d9319f0",
- "notes": "Les deux Journaux de voyage de la Vieille Lune reviennent au parcours : 1 énergie chacun.",
+ "notes": "La fiche montre toutes les quêtes à faire avant une connaissance, et le parcours commence par ce qui rapporte le plus d'énergie. 56 fiches corrigées.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -748,6 +748,13 @@
    "fichier": "test/paquets/vell-maj-1798626026.zip",
    "sha256": "b217961c467df6edecd772d1c8b115b82bfaeef208fab8b236ef1dd29675b17c",
    "taille": 2897685
+  },
+  {
+   "depuis": 1798626026,
+   "numero": 1798635269,
+   "fichier": "test/paquets/vell-maj-1798635269.zip",
+   "sha256": "dec12940e65f686761c564a80052756314e792c8ae736c3f794b30cad3db1419",
+   "taille": 3509565
   }
  ],
  "installateur": {
