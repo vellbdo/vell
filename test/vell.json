@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798703501,
- "commit": "f8e40071",
+ "numero": 1798707413,
+ "commit": "556e3e0d",
  "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Des photos des lieux dans la fenêtre en jeu : 576 endroits en images.",
+ "notes": "Textes de la fenêtre en jeu réécrits : une action claire par étape, plus rien de coupé ni de répété. Fossiles d’arbre d’hiver : Vell mène au fossile et regroupe les sept monstres en une liste.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -874,6 +874,13 @@
    "fichier": "test/paquets/vell-maj-1798703501.zip",
    "sha256": "f83e938e68fb597f14cad65ec647cedee10a294c26856ccd2948002aa67f10f4",
    "taille": 33973527
+  },
+  {
+   "depuis": 1798703501,
+   "numero": 1798707413,
+   "fichier": "test/paquets/vell-maj-1798707413.zip",
+   "sha256": "199e65c25757b208b53f095e0b5d50f1b6a47764ea8ce152e8d544738ea9364b",
+   "taille": 898522
   }
  ],
  "installateur": {
