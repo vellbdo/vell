@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798709328,
- "commit": "be8bf372",
+ "numero": 1798713079,
+ "commit": "3754e5c5",
  "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Histoires : le nom de la quête à chercher, avant de commencer, en route et à l’arrêt. 1 036 photos des lieux dans la fenêtre en jeu.",
+ "notes": "Histoires : une étape de ton parcours comme les autres, le numéro d’objectif reste affiché.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -888,6 +888,13 @@
    "fichier": "test/paquets/vell-maj-1798709328.zip",
    "sha256": "ff8329953905f5a0ea489ebd677e02acb892487920aeecb3baa9e0598dcc8955",
    "taille": 27373737
+  },
+  {
+   "depuis": 1798709328,
+   "numero": 1798713079,
+   "fichier": "test/paquets/vell-maj-1798713079.zip",
+   "sha256": "53b0dcadb76a6114f38ce7c8c4daca4a692e3e22a642042b0563647c21edfebc",
+   "taille": 165339
   }
  ],
  "installateur": {
