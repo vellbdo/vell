@@ -1,8 +1,8 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798751360,
- "commit": "7238e55a",
+ "numero": 1798752306,
+ "commit": "db6e8a1a",
  "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
  "notes": "",
@@ -979,6 +979,13 @@
    "fichier": "test/paquets/vell-maj-1798751360.zip",
    "sha256": "fd8580dda0fe388a6d4bb4dad25289f10107176c94c3136f98cfdf397560bc3d",
    "taille": 3506823
+  },
+  {
+   "depuis": 1798751360,
+   "numero": 1798752306,
+   "fichier": "test/paquets/vell-maj-1798752306.zip",
+   "sha256": "95e50fe7ea1cdedb4833647aad662d57780ad6f02c01882498b7d726b6848ddc",
+   "taille": 86523
   }
  ],
  "installateur": {
