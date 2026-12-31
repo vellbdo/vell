@@ -60,7 +60,7 @@
 "bdo_companion/modules/energie/data/carte_territoires.npz": "d58c5205db2e614dc31d9cfbe6d0b06599b98a7595122f04d778fb6a26ce4a35",
 "bdo_companion/modules/energie/data/chaines.json": "7e55eb433f6eaa354887466ecf8b7d74d14704abe4c5c31efad3c8c3239065bb",
 "bdo_companion/modules/energie/data/conditions_levees.json": "08109bd5c2141db9410892b0adfdc5547e0fbc6ae2e3780ebe184f051119c592",
-"bdo_companion/modules/energie/data/consignes_en.json": "9e6273a698ada158ddcfdc4d45b9b7e05784c7f382ecc2e3ae87a98655eca0e8",
+"bdo_companion/modules/energie/data/consignes_en.json": "aa2d407d6b4bb02d3ab8f9d7209e57ff795ac85c1854851688eea6a2ba604e02",
 "bdo_companion/modules/energie/data/couts_energie.json": "0d71fbd63978d63065d282cedda960181aff80fc5610302b8ba63705d525e59e",
 "bdo_companion/modules/energie/data/enrichissements/debut_histoires.json": "f7c0bfbdf2446613b32b17e609bef9aed0470188a98ea8abce2c68f6026bf62d",
 "bdo_companion/modules/energie/data/enrichissements/entrees_instances.json": "c4a8002a31b66da22912e61b326ad2e374bfa888bb40535906acedcab971f732",
@@ -113,7 +113,7 @@
 "bdo_companion/modules/energie/data/journals_fr.json.gz": "e577196f0308d920deb6a0eb5b3e186a7a125ebf56828deb4daae1cd1fb37f56",
 "bdo_companion/modules/energie/data/journaux_guides.json": "9a404bab841943b762d4fecd5a447288ea01d989cfa81d4c83847cbc88e8b1c8",
 "bdo_companion/modules/energie/data/journaux_pastilles.json": "4b5559c6bc9ec0d5d149377548a3985f119069ca660e0e13144d2c4710fc1085",
-"bdo_companion/modules/energie/data/knowledge_fr.json.gz": "e2c9434c4167dee65378fd8b17c0add16c35e17c9b8bfb88f6d5e0a5f5d8b257",
+"bdo_companion/modules/energie/data/knowledge_fr.json.gz": "e19cb0c7e5398a2881054ecdfaabbe0274ac731bec616a0950a8503553ba7ca9",
 "bdo_companion/modules/energie/data/knowledge_icons/collected_conversationalist.webp": "6568c1fac55e38dce2192f3278fa57adaef6e10926027911b71a2bc8fb08ab0b",
 "bdo_companion/modules/energie/data/knowledge_icons/collected_ecology.webp": "23926533a795448e25758a39ee007fed0f66df0c953b5d942375d8f65c28c78c",
 "bdo_companion/modules/energie/data/knowledge_icons/collected_person.webp": "65997ab39c01e3b2753aa50984f082e325678acb0af21e26f8890f3caeff8ae6",
@@ -5100,8 +5100,8 @@
 "bdo_companion/modules/energie/data/knowledge_icons/unkown_intelligence.webp": "605c3a1e1d1322d684eb36d4687ddbb41061172b4f6f8a6232cf57b9ed160c3d",
 "bdo_companion/modules/energie/data/lieux_corriges.json": "13ed71d5ba6eed988c251d8bbbc5a9e9d8b935332748e979def8009af80d4d76",
 "bdo_companion/modules/energie/data/lieux_point3.json": "98bf89f631f48f1e1ec5be28e180f0d8fff058350ddee49df0d63f50a41e4cb0",
-"bdo_companion/modules/energie/data/mini_etapes.json": "c4f510f918d3a5987edadd609572130a60f3cc186851f5ca7d53d387b0b7b95c",
-"bdo_companion/modules/energie/data/mini_etapes_en.json": "afdcb2903744a31000da5c9c83f64b1129547942e11ebc7078256b427ca6bc12",
+"bdo_companion/modules/energie/data/mini_etapes.json": "25f128e536421602907d337a12d6959c960b5b9c3c4861a03962d51e8d543885",
+"bdo_companion/modules/energie/data/mini_etapes_en.json": "01f67b847aaaea3c7165775e8727fc606418bfac2e5f8711c39cebdf75b96da8",
 "bdo_companion/modules/energie/data/npc_amity.json": "cd3f8c8662e7749878c013ce511fd412cdda0362e92c3a727bca6b36fc0108c0",
 "bdo_companion/modules/energie/data/photos_lieux.json": "bb801bd1c3ea52131420e17230fdcace91bf6c0e0757b51d2fbd2336e5e4ad80",
 "bdo_companion/modules/energie/data/quetes_alternatives.json": "a62e4f64a9f6c024f1629e5c6478bb542e8f6089f42e6adb3c4932862444b09f",
@@ -10196,6 +10196,6 @@
 "bdo_companion/ui/topbar.pyc": "369e2db7739cc268408f242e5e03a7a98946ee19238e36c9ea014d59cc469003",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "0a8c301bf4f0095f00673a28fbaa98435e680038d281b89639302a9deab81326",
-"version.txt": "4de815bbb7bde67bb46d81da6624812d9ef3ef75f3df05af4c3c22c0de4504fc"
+"version.json": "61d562d34ed8478d74fec7551f72ac6e5209bbddc85a5de256f4ff7a849969f1",
+"version.txt": "d94a0cb7b46941ddea11ab69510531c550792ab790802c2a23a196369ff9b98f"
 }
