@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798717100,
- "commit": "34385c86",
+ "numero": 1798722134,
+ "commit": "000ea2d0",
  "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Cinq lieux à découvrir portaient un autre nom que le leur (Mur de pierre d’Hexe, Olvia, Kaia…) : c’est corrigé.",
+ "notes": "",
  "maj": [
   {
    "depuis": 1795268027,
@@ -909,6 +909,13 @@
    "fichier": "test/paquets/vell-maj-1798717100.zip",
    "sha256": "b7e2134b0d03b940ee5cc819b075c48e14a67a0e7612524d53cd43953f9cfd59",
    "taille": 2596637
+  },
+  {
+   "depuis": 1798717100,
+   "numero": 1798722134,
+   "fichier": "test/paquets/vell-maj-1798722134.zip",
+   "sha256": "f88678cbd9749d7ca61d950dbb0020403edee7894c860f3bb8c5cbfc8747a996",
+   "taille": 3202075
   }
  ],
  "installateur": {
