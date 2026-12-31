@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798674058,
- "commit": "297389ec",
- "date": "2026-12-30",
+ "numero": 1798702557,
+ "commit": "b43a2587",
+ "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Le parcours est retravaillé, les consignes sont plus courtes et les longues suites de quêtes ont une barre de progression.",
+ "notes": "Le bouton Fait reste visible quand la fenêtre se réduit pendant une étape en plusieurs parties.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -419,6 +419,13 @@
    "fichier": "beta/paquets/vell-maj-1798674058.zip",
    "sha256": "6194ef1fcf14e512ac9d1b84a6337d8188fe48df06bb1fcdcb60582c1698dd7e",
    "taille": 4039949
+  },
+  {
+   "depuis": 1798674058,
+   "numero": 1798702557,
+   "fichier": "beta/paquets/vell-maj-1798702557.zip",
+   "sha256": "3881bc7b38317fb334a935613e9a0db6a090a0ab6baa80d1a56fc1866ecd3c63",
+   "taille": 59771
   }
  ],
  "installateur": {

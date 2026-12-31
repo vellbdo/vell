@@ -5176,7 +5176,7 @@
 "bdo_companion/modules/objectifs/logic.pyc": "016a4d167f5802108b09a3885dc1fd6126814068951e4b95ec4f8aad30b8f636",
 "bdo_companion/modules/objectifs/map_view.pyc": "eee11fd38bc63b0f6e4d9879b3a2ea8e41a0324f52a3c95e9276fb35589e1ec9",
 "bdo_companion/modules/objectifs/minimap_path.pyc": "a0faf5164c38638e8a39915aa4f3631f4627014b32364dfa9ef3ac6cb89a30a7",
-"bdo_companion/modules/objectifs/overlay.pyc": "ec953ba75f2590484f8ccefe74461163c143f8dd650a91bfc424f58bb3322b71",
+"bdo_companion/modules/objectifs/overlay.pyc": "33bfa35cd017c54a475a9dc489e8ec31e6e0eff373f3a455813978eac024b5f5",
 "bdo_companion/modules/objectifs/page.pyc": "c3ed4339d6243143bc5282559ae196b9cd30ddc4fafe8dddc7cdad65656c6b14",
 "bdo_companion/modules/objectifs/position.pyc": "577934844d9ccc88fb60183619bb091bbb0d6a425cfe5a3ad125839263c963be",
 "bdo_companion/modules/objectifs/roads.pyc": "ac930f13c58cee7642f2e177df8b82909a9ea8117df27e5ca610fc672b76f680",
@@ -9165,6 +9165,6 @@
 "bdo_companion/ui/topbar.pyc": "ceaf7f25fb5e267626a38916d3f1d138dc9fa7e4db5df37e92055464b6e8224a",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "599b0ae5799d0631adde3dec63778c3ee18b361a2e2c1b9963ad98c359deca38",
-"version.txt": "a004c3ecb2627ed66374b71cb0747e1214f29eaf379576d6c680d49b58cc60ce"
+"version.json": "4a92a1010dad5ca700037bd6fcf4057fad9abfb778e5007bcc83e10729a8cfbf",
+"version.txt": "0b1a8191fd84ebfdcd7b611b7ca121991d82a6201c210e7395c91c8d8cf9f201"
 }
