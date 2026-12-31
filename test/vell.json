@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798713079,
- "commit": "3754e5c5",
+ "numero": 1798715473,
+ "commit": "6c252b20",
  "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Histoires : une étape de ton parcours comme les autres, le numéro d’objectif reste affiché.",
+ "notes": "Désert : par où entrer dans le Temple d’Aakman et les Ruines d’Hystria. Zones de chasse : 41 consignes citaient un mauvais lieu, c’est corrigé.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -895,6 +895,13 @@
    "fichier": "test/paquets/vell-maj-1798713079.zip",
    "sha256": "53b0dcadb76a6114f38ce7c8c4daca4a692e3e22a642042b0563647c21edfebc",
    "taille": 165339
+  },
+  {
+   "depuis": 1798713079,
+   "numero": 1798715473,
+   "fichier": "test/paquets/vell-maj-1798715473.zip",
+   "sha256": "a95edfe3fc4b537c1cb4b1b9f056a0dc5894817ed66b8160c199b8bcf908ddb1",
+   "taille": 2813692
   }
  ],
  "installateur": {
