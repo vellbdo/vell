@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798703501,
- "commit": "f8e40071",
+ "numero": 1798717713,
+ "commit": "65d093aa",
  "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Des photos des lieux dans la fenêtre en jeu : 576 endroits en images.",
+ "notes": "",
  "maj": [
   {
    "depuis": 1795268027,
@@ -433,6 +433,13 @@
    "fichier": "beta/paquets/vell-maj-1798703501.zip",
    "sha256": "298a08812a2baf7eeb2f1b22d813dd9be8c9c3eb12e808e55b292466b5da5eb3",
    "taille": 34423159
+  },
+  {
+   "depuis": 1798703501,
+   "numero": 1798717713,
+   "fichier": "beta/paquets/vell-maj-1798717713.zip",
+   "sha256": "de22fed0db099d0abc613c4821e3729968357d4044e21cda29e49c2dadc15298",
+   "taille": 30860815
   }
  ],
  "installateur": {
