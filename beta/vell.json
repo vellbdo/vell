@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798702557,
- "commit": "b43a2587",
+ "numero": 1798703501,
+ "commit": "f8e40071",
  "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Le bouton Fait reste visible quand la fenêtre se réduit pendant une étape en plusieurs parties.",
+ "notes": "Des photos des lieux dans la fenêtre en jeu : 576 endroits en images.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -426,6 +426,13 @@
    "fichier": "beta/paquets/vell-maj-1798702557.zip",
    "sha256": "3881bc7b38317fb334a935613e9a0db6a090a0ab6baa80d1a56fc1866ecd3c63",
    "taille": 59771
+  },
+  {
+   "depuis": 1798702557,
+   "numero": 1798703501,
+   "fichier": "beta/paquets/vell-maj-1798703501.zip",
+   "sha256": "298a08812a2baf7eeb2f1b22d813dd9be8c9c3eb12e808e55b292466b5da5eb3",
+   "taille": 34423159
   }
  ],
  "installateur": {
