@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798715473,
- "commit": "6c252b20",
+ "numero": 1798717100,
+ "commit": "34385c86",
  "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Désert : par où entrer dans le Temple d’Aakman et les Ruines d’Hystria. Zones de chasse : 41 consignes citaient un mauvais lieu, c’est corrigé.",
+ "notes": "Cinq lieux à découvrir portaient un autre nom que le leur (Mur de pierre d’Hexe, Olvia, Kaia…) : c’est corrigé.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -902,6 +902,13 @@
    "fichier": "test/paquets/vell-maj-1798715473.zip",
    "sha256": "a95edfe3fc4b537c1cb4b1b9f056a0dc5894817ed66b8160c199b8bcf908ddb1",
    "taille": 2813692
+  },
+  {
+   "depuis": 1798715473,
+   "numero": 1798717100,
+   "fichier": "test/paquets/vell-maj-1798717100.zip",
+   "sha256": "b7e2134b0d03b940ee5cc819b075c48e14a67a0e7612524d53cd43953f9cfd59",
+   "taille": 2596637
   }
  ],
  "installateur": {
