@@ -5129,7 +5129,7 @@
 "bdo_companion/modules/energie/logic.pyc": "053624c1da74f72c5df0ad5db0280c5cd48da319607ef37e73c244792515e487",
 "bdo_companion/modules/energie/maximiser.pyc": "9af7d3278b5e84f885bc0da2b2918613e8c0b9ce7ea84f6268ee00ed0c5e7784",
 "bdo_companion/modules/energie/mes_quetes.pyc": "ffc574f9dec9d8d669bf6f3fdb8babaf3ed3ff4ebd816790a4da5654427ecddd",
-"bdo_companion/modules/energie/mini_etapes.pyc": "368849565003ba1660a315cda17fba1d24f32b9b29e8833f5299466466781341",
+"bdo_companion/modules/energie/mini_etapes.pyc": "f0d8364111544b700b5aa99eb8118286a2fcee837fb4d8edfef795227fd7d093",
 "bdo_companion/modules/energie/mini_etapes_en.pyc": "3bfd119cc930a96ea5ee898d3cd43f0717f194c89dd796ed295f6f18ae6c6217",
 "bdo_companion/modules/energie/moteur_energie.pyc": "b9680fd1130315720e2ba6f448799483c09e4ac0c23ac2f6a3df89e5ddc26cdc",
 "bdo_companion/modules/energie/moteur_prerequis.pyc": "2078418d1f3bf2db7f47e0dbd4bde5fc083fad7d69a886009304b445da83ac9a",
@@ -5177,7 +5177,7 @@
 "bdo_companion/modules/objectifs/logic.pyc": "eb7433e3fb300ebdafdebb5fe40b882cf59c5b1a021013817a4e8b50af969087",
 "bdo_companion/modules/objectifs/map_view.pyc": "eee11fd38bc63b0f6e4d9879b3a2ea8e41a0324f52a3c95e9276fb35589e1ec9",
 "bdo_companion/modules/objectifs/minimap_path.pyc": "a0faf5164c38638e8a39915aa4f3631f4627014b32364dfa9ef3ac6cb89a30a7",
-"bdo_companion/modules/objectifs/overlay.pyc": "c80954aab527f6f53cba09d8613ea4094f39862ae7063ad94db5b0f88650dc51",
+"bdo_companion/modules/objectifs/overlay.pyc": "890b9e0cb56b58f932d30eeb6205f531c4b35c973137ea0eaf17547a66e04cf6",
 "bdo_companion/modules/objectifs/page.pyc": "c3ed4339d6243143bc5282559ae196b9cd30ddc4fafe8dddc7cdad65656c6b14",
 "bdo_companion/modules/objectifs/position.pyc": "577934844d9ccc88fb60183619bb091bbb0d6a425cfe5a3ad125839263c963be",
 "bdo_companion/modules/objectifs/roads.pyc": "ac930f13c58cee7642f2e177df8b82909a9ea8117df27e5ca610fc672b76f680",
@@ -10196,6 +10196,6 @@
 "bdo_companion/ui/topbar.pyc": "369e2db7739cc268408f242e5e03a7a98946ee19238e36c9ea014d59cc469003",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "ccd745ac995ae42abf850d538a9d34c343b1aeb9937f45e97ad32281359250c6",
-"version.txt": "eeaca6877b587e9461093531fcbad709e4e04a766dbc9e02df482018a1696657"
+"version.json": "f922418a17d7a8f1c985dd1fb231b84c163774b6f67954ca1d4c702e582f0e06",
+"version.txt": "db2e7d91434f17d5e9c63d391d319f1ce9379af42489b491ea365ecf13a2a7c9"
 }
