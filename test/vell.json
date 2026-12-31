@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798673143,
- "commit": "ab61a043",
- "date": "2026-12-30",
+ "numero": 1798702557,
+ "commit": "b43a2587",
+ "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Les consignes sont réécrites : une phrase courte qui dit quoi faire et où. L’Autel du magicien mène maintenant à la bonne personne.",
+ "notes": "Le bouton Fait reste visible quand la fenêtre se réduit pendant une étape en plusieurs parties.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -860,6 +860,13 @@
    "fichier": "test/paquets/vell-maj-1798673143.zip",
    "sha256": "00a16d16c2c80762e53f81b4c3fe1b6363a1304db9166a902cdefb81f0f6d6ed",
    "taille": 3420549
+  },
+  {
+   "depuis": 1798673143,
+   "numero": 1798702557,
+   "fichier": "test/paquets/vell-maj-1798702557.zip",
+   "sha256": "acd87b64cdd968237fb4ff14240e4c1061d70edb560a2f6d6ef629d6e527a5d7",
+   "taille": 153082
   }
  ],
  "installateur": {
