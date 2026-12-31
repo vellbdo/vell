@@ -1,11 +1,11 @@
 {
  "format": 2,
  "version": "0.6",
- "numero": 1798707413,
- "commit": "556e3e0d",
+ "numero": 1798709328,
+ "commit": "be8bf372",
  "date": "2026-12-31",
  "socle": "73153f0f9d9319f0",
- "notes": "Textes de la fenêtre en jeu réécrits : une action claire par étape, plus rien de coupé ni de répété. Fossiles d’arbre d’hiver : Vell mène au fossile et regroupe les sept monstres en une liste.",
+ "notes": "Histoires : le nom de la quête à chercher, avant de commencer, en route et à l’arrêt. 1 036 photos des lieux dans la fenêtre en jeu.",
  "maj": [
   {
    "depuis": 1795268027,
@@ -881,6 +881,13 @@
    "fichier": "test/paquets/vell-maj-1798707413.zip",
    "sha256": "199e65c25757b208b53f095e0b5d50f1b6a47764ea8ce152e8d544738ea9364b",
    "taille": 898522
+  },
+  {
+   "depuis": 1798707413,
+   "numero": 1798709328,
+   "fichier": "test/paquets/vell-maj-1798709328.zip",
+   "sha256": "ff8329953905f5a0ea489ebd677e02acb892487920aeecb3baa9e0598dcc8955",
+   "taille": 27373737
   }
  ],
  "installateur": {
