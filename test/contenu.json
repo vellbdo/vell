@@ -5138,7 +5138,7 @@
 "bdo_companion/modules/energie/page.pyc": "19aa194a977bbadf3496734b5feb7576dbf6982390b76e9c28cdc6198e74b4c9",
 "bdo_companion/modules/energie/paliers.pyc": "36bbeffc75f36c2c5db0f5e36adf1582cdeea9cb8826d1af2e30f49975e7b74e",
 "bdo_companion/modules/energie/parcours.pyc": "67b2e048a47d5d1b1f2e1bbb5814bc0e51011489af1f94b0886f3118fc054044",
-"bdo_companion/modules/energie/parcours_actif.pyc": "c15bfa954cfd42557c8b7231e9479ede0a30d0524b47c9732c3b27088077b7a5",
+"bdo_companion/modules/energie/parcours_actif.pyc": "1fe7ff5e45a220e216e3c6ea7462c7870925856389e822e61641704c109926b1",
 "bdo_companion/modules/energie/parcours_tab.pyc": "222d73dba38483bc884ab0c72387d668639effb48fc4132cb9d1e30b05c6f34e",
 "bdo_companion/modules/energie/place_status.pyc": "3c25ab485e5b2a981776a207860a81fb0698cdd5953e54a1c5dae5034db974dd",
 "bdo_companion/modules/energie/planificateur.pyc": "1c2c95e46f4e7fa918b2fdbe4e5c78b981a536e2cbd46a7c01f4edec21c99ac3",
@@ -10867,6 +10867,6 @@
 "bdo_companion/ui/topbar.pyc": "369e2db7739cc268408f242e5e03a7a98946ee19238e36c9ea014d59cc469003",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "e3d3e38829fd643c616d723f67ccc9cdee05d748e53192a5fa99df5ed74a42f5",
-"version.txt": "abe34bcb8c9e173a7d0ff74ae71c751e2d1f00e433ae97ec98efd8e17271f593"
+"version.json": "29cf7c9c3c4cc573e488937ebc7e3afa022e43581a98d627ec82e163d419d449",
+"version.txt": "61301dbcb0cc560f1831db710ea84504cdcad60f7c14077d5c6c17f28d6419f2"
 }
