@@ -5148,9 +5148,9 @@
 "bdo_companion/modules/energie/public.pyc": "f577744f4549fa7ef8557bdae04fc97cbf377acd85d6ad48ff9ac49eeb8da06b",
 "bdo_companion/modules/energie/questrewards.pyc": "1ce1dd8e2cdd80f0edc124adb12cff7e03507f99f06069fedca994c5f983cd59",
 "bdo_companion/modules/energie/quetes_principales.pyc": "1c6f375233f87736a85fb917bb47f459991f9c75fbcfbe4652f9d5c2fccc6c0a",
-"bdo_companion/modules/energie/requirements.pyc": "46e0e64ab49fe98b73d56ec37b5d2ec990c881cafbb86dd98201eba335301a80",
+"bdo_companion/modules/energie/requirements.pyc": "4889774ae7887450590b95b3c0a1ffb225e72ce76af34e75533ae7caa5454bcc",
 "bdo_companion/modules/energie/suite_fiche.pyc": "edf5fbb24393e70ec933931c62cbde5ede2b190bf1b79be3800d3f2ee82e7118",
-"bdo_companion/modules/energie/suite_quetes.pyc": "9fa74ea30139eebbf7331a22c2cde4a175aca9ab867646d5bf31ba274956a226",
+"bdo_companion/modules/energie/suite_quetes.pyc": "ee33b1f46b22a544b5e0f7f136ceae03ae1ba987899b1d623d107d04184dc65a",
 "bdo_companion/modules/energie/sujets.pyc": "c5a2d83a49cd58168d121687d520f4352d12bd645bf86bfe51a321696a3a2c87",
 "bdo_companion/modules/energie/tips.pyc": "8f66f45708dac5de6abeb990d1fee880ad6180a6747361a3d98fa0d2d3854176",
 "bdo_companion/modules/energie/titles.pyc": "f0a2dc2b15d84286d3bd8c38e1597e3f809245fb7d8002bc0e4f92478bd235cb",
@@ -5173,7 +5173,7 @@
 "bdo_companion/modules/objectifs/essai_3d.pyc": "6e0494829202d1639aadd9959724619399343a5ac06c013de8f6fc6e8b04675c",
 "bdo_companion/modules/objectifs/essai_desert.pyc": "b8ddd50aa6966071d799ca164d00c362f183f50c501bbb3ff99453276dab54b3",
 "bdo_companion/modules/objectifs/etage.pyc": "f53e883e180594e32c26710e6353dc7524583e9003a652fc4246621d5dcb0b70",
-"bdo_companion/modules/objectifs/histoire.pyc": "127e68ff3e72ad4ad928aa494b2581b9e5c1797a9fab47a4098f38c4a604b9c5",
+"bdo_companion/modules/objectifs/histoire.pyc": "0f33f85c5e4b55099293afabbd1c61bdbb0fc7789692eacf45916fbc954c1bdf",
 "bdo_companion/modules/objectifs/histoire_vue.pyc": "168c14f196f5f91804964d5e18990376a576f4021aba22e9733ec4c88c802c99",
 "bdo_companion/modules/objectifs/hotkeys.pyc": "93e1efb9f420f441d62fcc6165b8fc662177195ad1ccb05ce3f174c7892c944f",
 "bdo_companion/modules/objectifs/limites.pyc": "70d4da791825b7dbd5c45972a7f4170147a9fd7f695673881259ba7b5bffa6b4",
@@ -11602,6 +11602,6 @@
 "bdo_companion/ui/topbar.pyc": "369e2db7739cc268408f242e5e03a7a98946ee19238e36c9ea014d59cc469003",
 "bdo_companion/ui/widgets.pyc": "6bd5e4a5b7e50861723be76b9bb60f5e5473998ee6155c697ef3a53bfefd9293",
 "bdo_companion/ui/worldmap.pyc": "6eaf0b1cb095492794721e152b3860c903e13c4ca7e2126a0c038f9818f478d7",
-"version.json": "50074dd4e7ad4179336de4fd1bd90b7a036db80c0bae78b5126f48078ac595b8",
-"version.txt": "0bbeac30181c995857919e3c1b24c04f411c818cdfdcb11fa1c4dff3f42cabd4"
+"version.json": "46a8b2fe2c81fd66ec10d907a2c5f9ba2eb46cc3bce1ab56ed40963e90e4f2a2",
+"version.txt": "b4397664fe5a81dc98fd5de96267af0e867db6aca76aeaf84dffc13cbf80fdc8"
 }
